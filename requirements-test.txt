@@ -1,0 +1,2 @@
+# Test runner used by the local review-package builder and extracted-package verifier.
+pytest==9.1.1

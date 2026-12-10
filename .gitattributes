@@ -1,0 +1,6 @@
+* -text
+*.step binary
+*.pdf binary
+*.FCStd binary
+*.stl binary
+*.wasm binary

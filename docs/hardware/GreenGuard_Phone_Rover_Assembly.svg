@@ -1,0 +1,985 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="3500" viewBox="0 0 1680 3500" role="img" aria-labelledby="title desc">
+<title id="title">GreenGuard phone rover assembly sheet</title>
+<desc id="desc">One-page bench guide showing placement, mounting screws, battery fuse and master switch, SmartElex 10D driver and four motors, ESP32 DevKit, both sonars, GPS and motor fault checks for the phone-camera build.</desc>
+<defs>
+  <pattern id="tread" patternUnits="userSpaceOnUse" width="13" height="13" patternTransform="rotate(31)">
+    <rect width="13" height="13" fill="#22353e"/><path d="M 0 1 H 13" stroke="#506972" stroke-width="3"/>
+  </pattern>
+  <pattern id="cut" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(45)">
+    <rect width="9" height="9" fill="#d4e6ec"/><path d="M 0 0 H 9" stroke="#a5c4d0" stroke-width="3"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 Z" fill="context-stroke"/>
+  </marker>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Arial,sans-serif;fill:#152e37}
+  a:hover text{text-decoration:underline}
+</style>
+
+<rect x="0" y="0" width="1680" height="3500" rx="0" fill="#edf3f3" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1680" height="196" rx="0" fill="#12323c" stroke="none" stroke-width="1" />
+<path d="M1320 0h360v196h-650Z" fill="#164752" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1440 0h240v196h-405Z" fill="#1b535a" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="47" y="50" font-size="21" font-weight="750" text-anchor="start" style="fill:#94dbc5">GREENGUARD   /   BENCH ASSEMBLY</text>
+<text x="46" y="111" font-size="58" font-weight="770" text-anchor="start" style="fill:#ffffff">Wire the phone-guided rover</text>
+<text x="48" y="155" font-size="25" font-weight="510" text-anchor="start" style="fill:#daf2f0">ESP32 DevKit  +  SmartElex 10D  +  4 motors  +  phone over Wi-Fi</text>
+<rect x="1320" y="76" width="302" height="49" rx="23" fill="#f8e6bf" stroke="none" stroke-width="1" />
+<text x="1471" y="107" font-size="20" font-weight="780" text-anchor="middle" style="fill:#582f13">UNPLUG BATTERY FIRST</text>
+<rect x="46" y="218" width="1041" height="605" rx="22" fill="#ffffff" stroke="#c6d8dd" stroke-width="2" />
+<rect x="69" y="242" width="43" height="37" rx="10" fill="#daf1e8" stroke="none" stroke-width="1" />
+<text x="90.5" y="269" font-size="20" font-weight="800" text-anchor="middle" style="fill:#08746a">01</text>
+<text x="126" y="271" font-size="33" font-weight="740" text-anchor="start" style="fill:#152e37">Place the parts</text>
+<text x="71" y="306" font-size="20" font-weight="500" text-anchor="start" style="fill:#445f69">Top view · lid lifted off · proposed positions on the printed chassis</text>
+<path d="M948 351L1034 351" fill="none" stroke="#08746a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1024" y="334" font-size="19" font-weight="800" text-anchor="end" style="fill:#08746a">FRONT</text>
+<text x="79" y="417" font-size="18" font-weight="800" text-anchor="start" style="fill:#08746a">LEFT</text>
+<text x="79" y="705" font-size="18" font-weight="800" text-anchor="start" style="fill:#285bb2">RIGHT</text>
+<rect x="144" y="382" width="865" height="332" rx="31" fill="#94bfd0" stroke="#316c82" stroke-width="4" />
+<rect x="162" y="403" width="825" height="289" rx="19" fill="#e7f0f4" stroke="#578da3" stroke-width="2.5" />
+<rect x="170" y="412" width="376" height="268" rx="13" fill="#e0edf2" stroke="none" stroke-width="1" />
+<rect x="571" y="412" width="406" height="268" rx="13" fill="#f1f6f8" stroke="none" stroke-width="1" />
+<path d="M559 397L559 699" fill="none" stroke="#82a9b7" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8"/>
+<rect x="202" y="343" width="129" height="60" rx="23" fill="url(#tread)" stroke="#152b35" stroke-width="3" />
+<rect x="217" y="389" width="98" height="9" rx="4" fill="#0d242e" stroke="none" stroke-width="1" />
+<rect x="842" y="343" width="129" height="60" rx="23" fill="url(#tread)" stroke="#152b35" stroke-width="3" />
+<rect x="857" y="389" width="98" height="9" rx="4" fill="#0d242e" stroke="none" stroke-width="1" />
+<rect x="202" y="696" width="129" height="60" rx="23" fill="url(#tread)" stroke="#152b35" stroke-width="3" />
+<rect x="217" y="742" width="98" height="9" rx="4" fill="#0d242e" stroke="none" stroke-width="1" />
+<rect x="842" y="696" width="129" height="60" rx="23" fill="url(#tread)" stroke="#152b35" stroke-width="3" />
+<rect x="857" y="742" width="98" height="9" rx="4" fill="#0d242e" stroke="none" stroke-width="1" />
+<circle cx="177" cy="394" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="177" cy="702" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="346" cy="394" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="346" cy="702" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="522" cy="394" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="522" cy="702" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="595" cy="394" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="595" cy="702" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="796" cy="394" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="796" cy="702" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="968" cy="394" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<circle cx="968" cy="702" r="4" fill="#f2fbff" stroke="#2c677c" stroke-width="1.5"/>
+<text x="211" y="427" font-size="16" font-weight="800" text-anchor="start" style="fill:#08746a">RL</text>
+<text x="939" y="427" font-size="16" font-weight="800" text-anchor="end" style="fill:#08746a">FL</text>
+<text x="211" y="678" font-size="16" font-weight="800" text-anchor="start" style="fill:#285bb2">RR</text>
+<text x="939" y="678" font-size="16" font-weight="800" text-anchor="end" style="fill:#285bb2">FR</text>
+<path d="M280 405v46h477q17 0 17 -16t17 -16 17 16h82v-30 M657 451v58" fill="none" stroke="#08746a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 690v-29h477q17 0 17 13t17 13 17 -13h83v18 M654 661v-45" fill="none" stroke="#285bb2" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M472 537h63v-54h177" fill="none" stroke="#684498" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<path d="M475 573h105v-22h41" fill="none" stroke="#684498" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<path d="M325 603v48h-89 M259 634h188v-38 M435 634h159v-42" fill="none" stroke="#b02b32" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="381" y="444" width="9" height="15" rx="2" fill="#809fac" stroke="none" stroke-width="1" />
+<rect x="381" y="654" width="9" height="15" rx="2" fill="#809fac" stroke="none" stroke-width="1" />
+<rect x="536" y="444" width="9" height="15" rx="2" fill="#809fac" stroke="none" stroke-width="1" />
+<rect x="536" y="654" width="9" height="15" rx="2" fill="#809fac" stroke="none" stroke-width="1" />
+<rect x="730" y="444" width="9" height="15" rx="2" fill="#809fac" stroke="none" stroke-width="1" />
+<rect x="730" y="654" width="9" height="15" rx="2" fill="#809fac" stroke="none" stroke-width="1" />
+<rect x="258" y="469" width="178" height="122" rx="11" fill="none" stroke="#b78e51" stroke-width="2" stroke-dasharray="6 4"/>
+<g transform="translate(276 487) scale(1.13)">
+<rect x="0" y="6" width="116" height="58" rx="9" fill="#eaba60" stroke="#694819" stroke-width="2.8" />
+<rect x="105" y="15" width="23" height="40" rx="4" fill="#b76c26" stroke="#694819" stroke-width="2" />
+<rect x="8" y="10" width="9" height="49" rx="3" fill="#f7d993" stroke="none" stroke-width="1" />
+<rect x="89" y="10" width="9" height="49" rx="3" fill="#f7d993" stroke="none" stroke-width="1" />
+<text x="59" y="44" font-size="25" font-weight="800" text-anchor="middle" style="fill:#362612">3S</text>
+<text x="110" y="27" font-size="16" font-weight="800" text-anchor="middle" style="fill:#362612">+</text>
+<text x="110" y="51" font-size="17" font-weight="800" text-anchor="middle" style="fill:#362612">−</text>
+</g>
+<rect x="303" y="477" width="10" height="91" rx="2" fill="#434f50" stroke="none" stroke-width="1" />
+<rect x="374" y="477" width="10" height="91" rx="2" fill="#434f50" stroke="none" stroke-width="1" />
+<text x="346" y="582" font-size="20" font-weight="700" text-anchor="middle" style="fill:#604a29">Battery tray</text>
+<rect x="447" y="508" width="96" height="85" rx="7" fill="#18675e" stroke="#104b46" stroke-width="2.7" />
+<circle cx="457" cy="518" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="533" cy="518" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="457" cy="583" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="533" cy="583" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<text x="495.0" y="557.5" font-size="20" font-weight="680" text-anchor="middle" style="fill:#ffffff">ESP32</text>
+<rect x="452" y="558" width="7" height="22" rx="2" fill="#c9d5dc" stroke="none" stroke-width="1" />
+<text x="494" y="614" font-size="17" font-weight="640" text-anchor="middle" style="fill:#445f69">USB accessible</text>
+<rect x="617" y="501" width="150" height="111" rx="7" fill="#263d48" stroke="#102a33" stroke-width="2.7" />
+<circle cx="627" cy="511" r="3.5" fill="#e2edef" stroke="#102a33" stroke-width="1"/>
+<circle cx="757" cy="511" r="3.5" fill="#e2edef" stroke="#102a33" stroke-width="1"/>
+<circle cx="627" cy="602" r="3.5" fill="#e2edef" stroke="#102a33" stroke-width="1"/>
+<circle cx="757" cy="602" r="3.5" fill="#e2edef" stroke="#102a33" stroke-width="1"/>
+<text x="692.0" y="563.5" font-size="20" font-weight="680" text-anchor="middle" style="fill:#ffffff">SmartElex 10D</text>
+<circle cx="756" cy="516" r="4.7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M753.744 518.256L758.256 513.744" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="756" cy="531" r="4.7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M753.744 533.256L758.256 528.744" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="756" cy="546" r="4.7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M753.744 548.256L758.256 543.744" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="756" cy="561" r="4.7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M753.744 563.256L758.256 558.744" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="756" cy="576" r="4.7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M753.744 578.256L758.256 573.744" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="756" cy="591" r="4.7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M753.744 593.256L758.256 588.744" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="649" y="430" width="121" height="52" rx="7" fill="#18675e" stroke="#104b46" stroke-width="2.7" />
+<circle cx="659" cy="440" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="760" cy="440" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="659" cy="472" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="760" cy="472" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<text x="709.5" y="463.0" font-size="20" font-weight="680" text-anchor="middle" style="fill:#ffffff">GPS</text>
+<rect x="777" y="432" width="51" height="42" rx="6" fill="#edcf79" stroke="#785b27" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M766 459q14 12 18 -6" fill="none" stroke="#7b5e32" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="807" y="421" font-size="17" font-weight="650" text-anchor="middle" style="fill:#445f69">Antenna ↑ roof</text>
+<rect x="808" y="495" width="135" height="54" rx="7" fill="#366659" stroke="#104b46" stroke-width="2.7" />
+<circle cx="818" cy="505" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="933" cy="505" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="818" cy="539" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<circle cx="933" cy="539" r="3.5" fill="#e2edef" stroke="#104b46" stroke-width="1"/>
+<text x="875.5" y="529.0" font-size="20" font-weight="680" text-anchor="middle" style="fill:#ffffff">5 V buck</text>
+<rect x="805" y="583" width="138" height="49" rx="9" fill="#fff7e4" stroke="#b58d56" stroke-width="1.8" stroke-dasharray="6 4"/>
+<rect x="813" y="599" width="13" height="15" rx="2" fill="#854c2c" stroke="none" stroke-width="1" />
+<rect x="833" y="599" width="13" height="15" rx="2" fill="#854c2c" stroke="none" stroke-width="1" />
+<path d="M826 604L830 604" fill="none" stroke="#9b5709" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="856" y="603" font-size="15" font-weight="680" text-anchor="start" style="fill:#6e542c">Motor feed</text>
+<text x="856" y="621" font-size="15" font-weight="680" text-anchor="start" style="fill:#6e542c">unplugged</text>
+<rect x="172" y="609" width="59" height="40" rx="7" fill="#233a45" stroke="#1c4a5c" stroke-width="2" />
+<text x="201" y="637" font-size="19" font-weight="800" text-anchor="middle" style="fill:#ffffff">I / O</text>
+<text x="175" y="601" font-size="17" font-weight="700" text-anchor="start" style="fill:#152e37">Master</text>
+<rect x="259" y="613" width="120" height="38" rx="8" fill="#f5ead4" stroke="#ad8050" stroke-width="2" />
+<path d="M269 631L282 631" fill="none" stroke="#b02b32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 631L368 631" fill="none" stroke="#b02b32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="319" y="638" font-size="19" font-weight="750" text-anchor="middle" style="fill:#683719">Fuse</text>
+<rect x="474" y="634" width="135" height="24" rx="5" fill="#435966" stroke="none" stroke-width="1" />
+<text x="541" y="651" font-size="17" font-weight="720" text-anchor="middle" style="fill:white">GND bus</text>
+<circle cx="484" cy="646" r="3.5" fill="#d9e5e8" stroke="none" stroke-width="1"/>
+<circle cx="503" cy="646" r="3.5" fill="#d9e5e8" stroke="none" stroke-width="1"/>
+<circle cx="580" cy="646" r="3.5" fill="#d9e5e8" stroke="none" stroke-width="1"/>
+<circle cx="594" cy="646" r="3.5" fill="#d9e5e8" stroke="none" stroke-width="1"/>
+<g transform="translate(597 360) scale(0.68)">
+<rect x="0" y="0" width="117" height="49" rx="7" fill="#2e799e" stroke="#154661" stroke-width="2.8" />
+<circle cx="28" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="28" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M20 19L36 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 24L36 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 29L36 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="89" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M81 19L97 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 24L97 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 29L97 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(597 705) scale(0.68)">
+<rect x="0" y="0" width="117" height="49" rx="7" fill="#2e799e" stroke="#154661" stroke-width="2.8" />
+<circle cx="28" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="28" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M20 19L36 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 24L36 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 29L36 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="89" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M81 19L97 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 24L97 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 29L97 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="587" y="365" font-size="17" font-weight="660" text-anchor="end" style="fill:#08746a">Left sonar</text>
+<text x="588" y="753" font-size="17" font-weight="660" text-anchor="end" style="fill:#285bb2">Right sonar</text>
+<rect x="395" y="392" width="100" height="21" rx="5" fill="#436476" stroke="#173c50" stroke-width="2" />
+<circle cx="405" cy="402" r="5" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M402.6 404.4L407.4 399.6" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="483" cy="402" r="5" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M480.6 404.4L485.4 399.6" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="445" y="380" font-size="17" font-weight="690" text-anchor="middle" style="fill:#445f69">Mast feet</text>
+<path d="M949 558h-143l-39 -14" fill="none" stroke="#627985" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="951" y="576" font-size="15" font-weight="660" text-anchor="end" style="fill:#445f69">Keep screws reachable</text>
+<text x="803" y="753" font-size="17" font-weight="700" text-anchor="end" style="fill:#285bb2">Rocker slack loops</text>
+<path d="M809 742h11v-34l-24 -34" fill="none" stroke="#285bb2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="73" y="779" width="987" height="29" rx="5" fill="#eaf2f4" stroke="none" stroke-width="1" />
+<text x="89" y="800" font-size="17" font-weight="590" text-anchor="start" style="fill:#445f69">Run motor pairs along the rails. Run thin signal wires separately. Move the rocker by hand and check for pinches.</text>
+<rect x="1109" y="218" width="525" height="605" rx="22" fill="#ffffff" stroke="#c6d8dd" stroke-width="2" />
+<rect x="1132" y="242" width="43" height="37" rx="10" fill="#daf1e8" stroke="none" stroke-width="1" />
+<text x="1153.5" y="269" font-size="20" font-weight="800" text-anchor="middle" style="fill:#08746a">02</text>
+<text x="1189" y="271" font-size="33" font-weight="740" text-anchor="start" style="fill:#152e37">Mount and strap</text>
+<rect x="1133" y="293" width="477" height="205" rx="12" fill="#f0f6f5" stroke="none" stroke-width="1" />
+<g transform="translate(1160 314) scale(1.13)">
+<rect x="0" y="0" width="66" height="112" rx="10" fill="#214350" stroke="#102a33" stroke-width="2.6" />
+<rect x="7" y="11" width="52" height="87" rx="5" fill="#d7eada" stroke="none" stroke-width="1" />
+<path d="M8 97L28 42H38L58 97Z" fill="#c2a177" stroke="#d7eada" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M9 93l16 -43m30 44L40 50" fill="none" stroke="#4f9b70" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 84h47" fill="none" stroke="#aee6cd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="33" cy="6" r="2" fill="#9cb9c1" stroke="none" stroke-width="1"/>
+</g>
+<rect x="1155" y="397" width="85" height="11" rx="2" fill="#327a69" stroke="none" stroke-width="1" />
+<path d="M1154 429h88v11h-88m43 0v24h38m-3 0h37" fill="none" stroke="#42697b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1252" cy="464" r="5" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M1249.6 466.4L1254.4 461.6" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 334q12 -13 24 0m-20 5q8 -8 16 0" fill="none" stroke="#08746a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1243 348L1280 348" fill="none" stroke="#08746a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<text x="1286" y="328" font-size="26" font-weight="750" text-anchor="start" style="fill:#152e37">Path phone</text>
+<text x="1286" y="357" font-size="19" font-weight="540" text-anchor="start" style="fill:#445f69">Rear lens faces the lane.</text>
+<text x="1286" y="382" font-size="19" font-weight="540" text-anchor="start" style="fill:#445f69">Seat in cradle + soft strap.</text>
+<text x="1286" y="407" font-size="19" font-weight="540" text-anchor="start" style="fill:#445f69">Join GreenGuard-Rover.</text>
+<text x="1286" y="432" font-size="19" font-weight="540" text-anchor="start" style="fill:#445f69">Open GreenGuard Path.</text>
+<text x="1150" y="488" font-size="16" font-weight="570" text-anchor="start" style="fill:#445f69">If using a crop phone, give it its own clamp and clear view.</text>
+<path d="M1134 522L1608 522" fill="none" stroke="#d7e5e8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1146" y="612" width="114" height="12" rx="2" fill="url(#cut)" stroke="#638995" stroke-width="2" />
+<rect x="1178" y="586" width="22" height="24" rx="2" fill="#d7be8b" stroke="#805d29" stroke-width="2" />
+<rect x="1151" y="565" width="109" height="12" rx="2" fill="#478478" stroke="#195349" stroke-width="2" />
+<rect x="1185" y="540" width="8" height="40" rx="0" fill="#9eb1bb" stroke="#38515d" stroke-width="1.5" />
+<rect x="1176" y="536" width="26" height="7" rx="2" fill="#a4b5bc" stroke="#38515d" stroke-width="1.5" />
+<path d="M1189 628v18" fill="none" stroke="#879ca4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M1180 632l5 -4h9l5 4 -5 5h-9Z" fill="#adc1c9" stroke="#526b77" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1280" y="559" font-size="23" font-weight="740" text-anchor="start" style="fill:#152e37">10D on four posts</text>
+<text x="1280" y="585" font-size="18" font-weight="530" text-anchor="start" style="fill:#445f69">M3 bolt + nut at each corner.</text>
+<text x="1280" y="609" font-size="18" font-weight="530" text-anchor="start" style="fill:#445f69">Match the holes and check length.</text>
+<text x="1280" y="633" font-size="18" font-weight="530" text-anchor="start" style="fill:#445f69">Bolt carrier to its front deck holes.</text>
+<path d="M1134 650L1608 650" fill="none" stroke="#d7e5e8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1147" y="670" width="103" height="34" rx="5" fill="#f1c577" stroke="#916628" stroke-width="2" />
+<rect x="1168" y="666" width="9" height="42" rx="2" fill="#39515e" stroke="none" stroke-width="1" />
+<rect x="1220" y="666" width="9" height="42" rx="2" fill="#39515e" stroke="none" stroke-width="1" />
+<text x="1278" y="678" font-size="19" font-weight="720" text-anchor="start" style="fill:#152e37">Two straps through the tray slots</text>
+<text x="1278" y="701" font-size="17" font-weight="520" text-anchor="start" style="fill:#445f69">Tie DevKit, GPS and buck to their carriers.</text>
+<path d="M1134 721L1608 721" fill="none" stroke="#d7e5e8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1181" y="735" width="10" height="52" rx="0" fill="url(#cut)" stroke="#537c8a" stroke-width="2" />
+<rect x="1167" y="742" width="17" height="39" rx="4" fill="#304753" stroke="#203642" stroke-width="2" />
+<path d="M1191 744h32l-5 6v22l5 6h-32" fill="#8c9da7" stroke="#435765" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1229 756L1247 756" fill="none" stroke="#9b6b29" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1229 770L1247 770" fill="none" stroke="#9b6b29" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1278" y="749" font-size="20" font-weight="730" text-anchor="start" style="fill:#152e37">Rocker snaps in from outside</text>
+<text x="1278" y="773" font-size="17" font-weight="510" text-anchor="start" style="fill:#445f69">Rear cover cutout · bezel outside.</text>
+<text x="1278" y="795" font-size="17" font-weight="510" text-anchor="start" style="fill:#445f69">Identify the switched contacts first.</text>
+<rect x="46" y="847" width="963" height="582" rx="22" fill="#ffffff" stroke="#c6d8dd" stroke-width="2" />
+<rect x="69" y="871" width="43" height="37" rx="10" fill="#daf1e8" stroke="none" stroke-width="1" />
+<text x="90.5" y="898" font-size="20" font-weight="800" text-anchor="middle" style="fill:#08746a">03</text>
+<text x="126" y="900" font-size="33" font-weight="740" text-anchor="start" style="fill:#152e37">Wire the motor driver</text>
+<text x="71" y="935" font-size="20" font-weight="500" text-anchor="start" style="fill:#445f69">Match the labels on the board. Read the screw bank in the orientation shown.</text>
+<rect x="255" y="960" width="292" height="323" rx="17" fill="#263d49" stroke="#14303d" stroke-width="3" />
+<circle cx="269" cy="974" r="6" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M266.12 976.88L271.88 971.12" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="533" cy="974" r="6" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M530.12 976.88L535.88 971.12" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="269" cy="1269" r="6" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M266.12 1271.88L271.88 1266.12" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="533" cy="1269" r="6" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M530.12 1271.88L535.88 1266.12" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="324" cy="1008" r="22" fill="#9eb3bd" stroke="#142b36" stroke-width="3"/>
+<path d="M312 1008h24m-12 -12v24" fill="none" stroke="#6b818c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="403" cy="1170" r="22" fill="#9eb3bd" stroke="#142b36" stroke-width="3"/>
+<path d="M391 1170h24m-12 -12v24" fill="none" stroke="#6b818c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="469" cy="1170" r="22" fill="#9eb3bd" stroke="#142b36" stroke-width="3"/>
+<path d="M457 1170h24m-12 -12v24" fill="none" stroke="#6b818c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="367" y="986" width="15" height="32" rx="3" fill="#ccd9de" stroke="#112631" stroke-width="1.5" />
+<rect x="370" y="1002" width="9" height="12" rx="2" fill="#496474" stroke="none" stroke-width="1" />
+<circle cx="410" cy="998" r="4" fill="#9be3a7" stroke="none" stroke-width="1"/>
+<text x="399" y="982" font-size="14" font-weight="700" text-anchor="start" style="fill:#dbeeee">PWR</text>
+<rect x="358" y="1034" width="66" height="46" rx="4" fill="#15282e" stroke="#82919a" stroke-width="2" />
+<rect x="363" y="1091" width="48" height="34" rx="4" fill="#15282e" stroke="#82919a" stroke-width="2" />
+<rect x="253" y="1192" width="29" height="36" rx="3" fill="#c5d8e2" stroke="#68848e" stroke-width="2" />
+<text x="293" y="1215" font-size="15" font-weight="690" text-anchor="start" style="fill:#e5eff2">USB</text>
+<text x="352" y="1256" font-size="19" font-weight="760" text-anchor="middle" style="fill:#f0f7f9">SmartElex 10D</text>
+<rect x="238" y="1019" width="50" height="149" rx="6" fill="#fbfcfa" stroke="#9bb4be" stroke-width="2" />
+<text x="83" y="978" font-size="21" font-weight="740" text-anchor="start" style="fill:#152e37">ESP32 DevKit</text>
+<text x="83" y="1002" font-size="18" font-weight="540" text-anchor="start" style="fill:#445f69">White PWM plug</text>
+<text x="83" y="1045" font-size="19" font-weight="700" text-anchor="start" style="fill:#364653">GND</text>
+<path d="M168 1039L239 1039" fill="none" stroke="#364653" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239" cy="1039" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<text x="250" y="1045" font-size="16" font-weight="795" text-anchor="start" style="fill:#152e37">GND</text>
+<circle cx="297" cy="1039" r="4" fill="#8b9ca4" stroke="#182f3c" stroke-width="1"/>
+<text x="83" y="1074" font-size="19" font-weight="700" text-anchor="start" style="fill:#285bb2">GPIO14</text>
+<path d="M168 1068L239 1068" fill="none" stroke="#285bb2" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239" cy="1068" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<text x="250" y="1074" font-size="16" font-weight="795" text-anchor="start" style="fill:#152e37">D2</text>
+<circle cx="297" cy="1068" r="4" fill="#8b9ca4" stroke="#182f3c" stroke-width="1"/>
+<text x="83" y="1103" font-size="19" font-weight="700" text-anchor="start" style="fill:#285bb2">GPIO27</text>
+<path d="M168 1097L239 1097" fill="none" stroke="#285bb2" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239" cy="1097" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<text x="250" y="1103" font-size="16" font-weight="795" text-anchor="start" style="fill:#152e37">S2</text>
+<circle cx="297" cy="1097" r="4" fill="#8b9ca4" stroke="#182f3c" stroke-width="1"/>
+<text x="83" y="1132" font-size="19" font-weight="700" text-anchor="start" style="fill:#08746a">GPIO26</text>
+<path d="M168 1126L239 1126" fill="none" stroke="#08746a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239" cy="1126" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<text x="250" y="1132" font-size="16" font-weight="795" text-anchor="start" style="fill:#152e37">D1</text>
+<circle cx="297" cy="1126" r="4" fill="#8b9ca4" stroke="#182f3c" stroke-width="1"/>
+<text x="83" y="1161" font-size="19" font-weight="700" text-anchor="start" style="fill:#08746a">GPIO25</text>
+<path d="M168 1155L239 1155" fill="none" stroke="#08746a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239" cy="1155" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<text x="250" y="1161" font-size="16" font-weight="795" text-anchor="start" style="fill:#152e37">S1</text>
+<circle cx="297" cy="1155" r="4" fill="#8b9ca4" stroke="#182f3c" stroke-width="1"/>
+<rect x="304" y="1063" width="21" height="11" rx="3" fill="#8ac2a7" stroke="#142f34" stroke-width="1" />
+<rect x="304" y="1092" width="21" height="11" rx="3" fill="#8ac2a7" stroke="#142f34" stroke-width="1" />
+<rect x="304" y="1121" width="21" height="11" rx="3" fill="#8ac2a7" stroke="#142f34" stroke-width="1" />
+<rect x="304" y="1150" width="21" height="11" rx="3" fill="#8ac2a7" stroke="#142f34" stroke-width="1" />
+<path d="M324 1155h20v-14" fill="none" stroke="#a6d6cb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="352" y="1145" font-size="16" font-weight="650" text-anchor="start" style="fill:#a6d6cb">3V3 shunts</text>
+<rect x="488" y="984" width="49" height="38" rx="5" fill="#162933" stroke="#5a7784" stroke-width="1.6" />
+<circle cx="512" cy="1003" r="12" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M506.24 1008.76L517.76 997.24" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479" y="1009" font-size="17" font-weight="760" text-anchor="end" style="fill:#ffffff">M1A</text>
+<circle cx="537" cy="1003" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<rect x="488" y="1031" width="49" height="38" rx="5" fill="#162933" stroke="#5a7784" stroke-width="1.6" />
+<circle cx="512" cy="1050" r="12" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M506.24 1055.76L517.76 1044.24" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479" y="1056" font-size="17" font-weight="760" text-anchor="end" style="fill:#ffffff">M1B</text>
+<circle cx="537" cy="1050" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<rect x="488" y="1078" width="49" height="38" rx="5" fill="#162933" stroke="#5a7784" stroke-width="1.6" />
+<circle cx="512" cy="1097" r="12" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M506.24 1102.76L517.76 1091.24" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479" y="1103" font-size="17" font-weight="760" text-anchor="end" style="fill:#ffffff">GND</text>
+<circle cx="537" cy="1097" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<rect x="488" y="1125" width="49" height="38" rx="5" fill="#162933" stroke="#5a7784" stroke-width="1.6" />
+<circle cx="512" cy="1144" r="12" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M506.24 1149.76L517.76 1138.24" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479" y="1150" font-size="17" font-weight="760" text-anchor="end" style="fill:#ffffff">VIN</text>
+<circle cx="537" cy="1144" r="5" fill="#b02b32" stroke="white" stroke-width="1"/>
+<rect x="488" y="1172" width="49" height="38" rx="5" fill="#162933" stroke="#5a7784" stroke-width="1.6" />
+<circle cx="512" cy="1191" r="12" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M506.24 1196.76L517.76 1185.24" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479" y="1197" font-size="17" font-weight="760" text-anchor="end" style="fill:#ffffff">M2B</text>
+<circle cx="537" cy="1191" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<rect x="488" y="1219" width="49" height="38" rx="5" fill="#162933" stroke="#5a7784" stroke-width="1.6" />
+<circle cx="512" cy="1238" r="12" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M506.24 1243.76L517.76 1232.24" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="479" y="1244" font-size="17" font-weight="760" text-anchor="end" style="fill:#ffffff">M2A</text>
+<circle cx="537" cy="1238" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<path d="M537 1097L607 1097" fill="none" stroke="#364653" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M537 1144L607 1144" fill="none" stroke="#b02b32" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="617" y="1103" font-size="19" font-weight="700" text-anchor="start" style="fill:#364653">GND → power ground bus</text>
+<text x="617" y="1150" font-size="19" font-weight="700" text-anchor="start" style="fill:#b02b32">VIN ← qualified motor +</text>
+<path d="M537 1003h128v-14h260 M537 1050h128v-7h260" fill="none" stroke="#08746a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M755 989L755 1043" fill="none" stroke="#08746a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="755" cy="989" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<circle cx="755" cy="1043" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<rect x="717" y="999" width="76" height="34" rx="7" fill="#edf4f2" stroke="#08746a" stroke-width="2.3" />
+<circle cx="734" cy="1016" r="8" fill="#d6e5e7" stroke="#08746a" stroke-width="1.7"/>
+<text x="764" y="1021" font-size="14" font-weight="760" text-anchor="middle" style="fill:#08746a">FRONT</text>
+<path d="M888 989L888 1043" fill="none" stroke="#08746a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888" cy="989" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<circle cx="888" cy="1043" r="5" fill="#08746a" stroke="white" stroke-width="1"/>
+<rect x="850" y="999" width="76" height="34" rx="7" fill="#edf4f2" stroke="#08746a" stroke-width="2.3" />
+<circle cx="867" cy="1016" r="8" fill="#d6e5e7" stroke="#08746a" stroke-width="1.7"/>
+<text x="897" y="1021" font-size="14" font-weight="760" text-anchor="middle" style="fill:#08746a">REAR</text>
+<text x="820" y="976" font-size="18" font-weight="760" text-anchor="middle" style="fill:#08746a">LEFT · CHANNEL 1</text>
+<path d="M537 1191h128v21h260 M537 1238h128v28h260" fill="none" stroke="#285bb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M755 1212L755 1266" fill="none" stroke="#285bb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="755" cy="1212" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<circle cx="755" cy="1266" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<rect x="717" y="1222" width="76" height="34" rx="7" fill="#edf4f2" stroke="#285bb2" stroke-width="2.3" />
+<circle cx="734" cy="1239" r="8" fill="#d6e5e7" stroke="#285bb2" stroke-width="1.7"/>
+<text x="764" y="1244" font-size="14" font-weight="760" text-anchor="middle" style="fill:#285bb2">FRONT</text>
+<path d="M888 1212L888 1266" fill="none" stroke="#285bb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888" cy="1212" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<circle cx="888" cy="1266" r="5" fill="#285bb2" stroke="white" stroke-width="1"/>
+<rect x="850" y="1222" width="76" height="34" rx="7" fill="#edf4f2" stroke="#285bb2" stroke-width="2.3" />
+<circle cx="867" cy="1239" r="8" fill="#d6e5e7" stroke="#285bb2" stroke-width="1.7"/>
+<text x="897" y="1244" font-size="14" font-weight="760" text-anchor="middle" style="fill:#285bb2">REAR</text>
+<text x="820" y="1199" font-size="18" font-weight="760" text-anchor="middle" style="fill:#285bb2">RIGHT · CHANNEL 2</text>
+<path d="M70 1305L981 1305" fill="none" stroke="#dce8ec" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="1337" font-size="20" font-weight="740" text-anchor="start" style="fill:#152e37">MODE switches · as numbered on DIP</text>
+<rect x="81" y="1351" width="75" height="48" rx="7" fill="#eef3f4" stroke="#c3d8dd" stroke-width="1.6" />
+<text x="118.5" y="1382" font-size="18" font-weight="780" text-anchor="middle" style="fill:#364653">1 OFF</text>
+<rect x="169" y="1351" width="75" height="48" rx="7" fill="#eef3f4" stroke="#c3d8dd" stroke-width="1.6" />
+<text x="206.5" y="1382" font-size="18" font-weight="780" text-anchor="middle" style="fill:#364653">2 OFF</text>
+<rect x="257" y="1351" width="75" height="48" rx="7" fill="#daf1e8" stroke="#c3d8dd" stroke-width="1.6" />
+<text x="294.5" y="1382" font-size="18" font-weight="780" text-anchor="middle" style="fill:#08746a">3 ON</text>
+<rect x="345" y="1351" width="75" height="48" rx="7" fill="#daf1e8" stroke="#c3d8dd" stroke-width="1.6" />
+<text x="382.5" y="1382" font-size="18" font-weight="780" text-anchor="middle" style="fill:#08746a">4 ON</text>
+<text x="452" y="1337" font-size="22" font-weight="740" text-anchor="start" style="fill:#08746a">3.3 V · fit the logic shunts</text>
+<text x="452" y="1364" font-size="18" font-weight="550" text-anchor="start" style="fill:#445f69">One shunt across each marked pair beside the white plug.</text>
+<text x="452" y="1388" font-size="18" font-weight="550" text-anchor="start" style="fill:#445f69">Set MODE and shunts with power disconnected.</text>
+<rect x="1031" y="847" width="603" height="582" rx="22" fill="#ffffff" stroke="#c6d8dd" stroke-width="2" />
+<rect x="1054" y="871" width="43" height="37" rx="10" fill="#daf1e8" stroke="none" stroke-width="1" />
+<text x="1075.5" y="898" font-size="20" font-weight="800" text-anchor="middle" style="fill:#08746a">04</text>
+<text x="1111" y="900" font-size="33" font-weight="740" text-anchor="start" style="fill:#152e37">Wire main power</text>
+<text x="1056" y="935" font-size="20" font-weight="500" text-anchor="start" style="fill:#445f69">One 3S battery and one 5 V buck</text>
+<g transform="translate(1058 958) scale(0.82)">
+<rect x="0" y="6" width="116" height="58" rx="9" fill="#eaba60" stroke="#694819" stroke-width="2.8" />
+<rect x="105" y="15" width="23" height="40" rx="4" fill="#b76c26" stroke="#694819" stroke-width="2" />
+<rect x="8" y="10" width="9" height="49" rx="3" fill="#f7d993" stroke="none" stroke-width="1" />
+<rect x="89" y="10" width="9" height="49" rx="3" fill="#f7d993" stroke="none" stroke-width="1" />
+<text x="59" y="44" font-size="25" font-weight="800" text-anchor="middle" style="fill:#362612">3S</text>
+<text x="110" y="27" font-size="16" font-weight="800" text-anchor="middle" style="fill:#362612">+</text>
+<text x="110" y="51" font-size="17" font-weight="800" text-anchor="middle" style="fill:#362612">−</text>
+</g>
+<path d="M1163 979L1194 979" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1194" y="962" width="126" height="33" rx="8" fill="#f9e4d9" stroke="#b02b32" stroke-width="2" />
+<text x="1257" y="986" font-size="18" font-weight="780" text-anchor="middle" style="fill:#b02b32">DC FUSE</text>
+<path d="M1320 979L1373 979" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1373" y="961" width="172" height="35" rx="8" fill="#f9e4d9" stroke="#b02b32" stroke-width="2" />
+<text x="1459" y="986" font-size="18" font-weight="780" text-anchor="middle" style="fill:#b02b32">DC ROCKER</text>
+<path d="M1545 979L1576 979" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1576 979v49H1326 M1470 1028v33" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1470" cy="1028" r="5" fill="#b02b32" stroke="white" stroke-width="1"/>
+<circle cx="1326" cy="1028" r="5" fill="#b02b32" stroke="white" stroke-width="1"/>
+<path d="M1326 1028H1180v55" fill="none" stroke="#9b5709" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<text x="1366" y="1051" font-size="16" font-weight="760" text-anchor="middle" style="fill:#b02b32">SWITCHED +</text>
+<rect x="1099" y="1097" width="164" height="60" rx="8" fill="#f9f0db" stroke="none" stroke-width="1" />
+<path d="M1180 1084L1180 1092" fill="none" stroke="#9b5709" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1171" y="1091" width="18" height="10" rx="2" fill="#fffaf0" stroke="#9b5709" stroke-width="2" />
+<rect x="1171" y="1113" width="18" height="10" rx="2" fill="#fffaf0" stroke="#9b5709" stroke-width="2" />
+<path d="M1197 1108h45" fill="none" stroke="#9b5709" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1251" y="1114" font-size="16" font-weight="780" text-anchor="start" style="fill:#9b5709">OPEN</text>
+<text x="1180" y="1148" font-size="15" font-weight="670" text-anchor="middle" style="fill:#70470f">Motor feed unplugged</text>
+<rect x="1341" y="1061" width="246" height="83" rx="9" fill="#e3f2eb" stroke="#5a9883" stroke-width="2" />
+<text x="1464" y="1090" font-size="21" font-weight="770" text-anchor="middle" style="fill:#08746a">5 V buck</text>
+<text x="1464" y="1117" font-size="17" font-weight="650" text-anchor="middle" style="fill:#08746a">VIN+ from switched +</text>
+<path d="M1180 1123v11m0 23v30" fill="none" stroke="#9b5709" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<path d="M1464 1144L1464 1187" fill="none" stroke="#b02b32" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1477" y="1174" font-size="16" font-weight="740" text-anchor="start" style="fill:#b02b32">VOUT+</text>
+<rect x="1077" y="1188" width="204" height="79" rx="8" fill="#e8eef1" stroke="#94abb5" stroke-width="2" />
+<text x="1179" y="1212" font-size="20" font-weight="760" text-anchor="middle" style="fill:#152e37">10D VIN screw</text>
+<text x="1179" y="1234" font-size="16" font-weight="630" text-anchor="middle" style="fill:#9b5709">7–12 V for this rover</text>
+<text x="1179" y="1257" font-size="15" font-weight="760" text-anchor="middle" style="fill:#364653">10D GND screw ↓</text>
+<rect x="1341" y="1188" width="246" height="76" rx="8" fill="#e8eef1" stroke="#94abb5" stroke-width="2" />
+<text x="1464" y="1216" font-size="19" font-weight="750" text-anchor="middle" style="fill:#152e37">DevKit 5V / VIN*</text>
+<text x="1464" y="1241" font-size="18" font-weight="660" text-anchor="middle" style="fill:#152e37">Both sonar VCC pins</text>
+<path d="M1163 999h12v15h-109v288h522" fill="none" stroke="#364653" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1175 1267v35 M1395 1144v26h-71v132 M1464 1264v38" fill="none" stroke="#364653" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1175" cy="1302" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<circle cx="1324" cy="1302" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<circle cx="1464" cy="1302" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<text x="1305" y="1328" font-size="18" font-weight="750" text-anchor="middle" style="fill:#364653">GND bus · motor return goes straight here</text>
+<text x="1058" y="1353" font-size="16" font-weight="540" text-anchor="start" style="fill:#445f69">Buck VIN− / VOUT−, DevKit and sensor grounds join the bus.</text>
+<text x="1058" y="1376" font-size="16" font-weight="540" text-anchor="start" style="fill:#445f69">*Confirm 5 V input on your DevKit. Unplug it before USB flashing.</text>
+<rect x="1052" y="1386" width="561" height="36" rx="5" fill="#fae6d4" stroke="none" stroke-width="1" />
+<text x="1060" y="1400" font-size="13.8" font-weight="720" text-anchor="start" style="fill:#7f3a17">5 V is below the 10D minimum. 12.6 V full-pack exceeds the motor limit.</text>
+<text x="1060" y="1416" font-size="13.8" font-weight="720" text-anchor="start" style="fill:#7f3a17">Verify the 7–12 V motor feed and DC fuse/switch ratings before powering.</text>
+<rect x="46" y="1454" width="950" height="565" rx="22" fill="#ffffff" stroke="#c6d8dd" stroke-width="2" />
+<rect x="69" y="1478" width="43" height="37" rx="10" fill="#daf1e8" stroke="none" stroke-width="1" />
+<text x="90.5" y="1505" font-size="20" font-weight="800" text-anchor="middle" style="fill:#08746a">05</text>
+<text x="126" y="1507" font-size="33" font-weight="740" text-anchor="start" style="fill:#152e37">Wire the sensors</text>
+<text x="71" y="1542" font-size="20" font-weight="500" text-anchor="start" style="fill:#445f69">ESP32 labels mean GPIO numbers. Match the labels printed on each board.</text>
+<g transform="translate(71 1559) scale(1)">
+<rect x="0" y="0" width="435" height="255" rx="11" fill="#f1f7f8" stroke="#c8dde1" stroke-width="1.5" />
+<text x="15" y="33" font-size="23" font-weight="750" text-anchor="start" style="fill:#08746a">Left side</text>
+<g transform="translate(17 54) scale(0.7)">
+<rect x="0" y="0" width="117" height="49" rx="7" fill="#2e799e" stroke="#154661" stroke-width="2.8" />
+<circle cx="28" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="28" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M20 19L36 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 24L36 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 29L36 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="89" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M81 19L97 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 24L97 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 29L97 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="110" y="77" font-size="18" font-weight="700" text-anchor="start" style="fill:#445f69">HC-SR04</text>
+<text x="17" y="119" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">VCC</text>
+<text x="17" y="153" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">TRIG</text>
+<text x="17" y="188" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">ECHO</text>
+<text x="17" y="230" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">GND</text>
+<path d="M84 113L251 113" fill="none" stroke="#b02b32" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="264" y="119" font-size="18" font-weight="700" text-anchor="start" style="fill:#b02b32">Buck 5 V</text>
+<path d="M84 147L251 147" fill="none" stroke="#08746a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="264" y="153" font-size="18" font-weight="700" text-anchor="start" style="fill:#08746a">GPIO32</text>
+<path d="M84 182L130 182" fill="none" stroke="#684498" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 182h8l5 -7 8 14 8 -14 8 14 5 -7h8" fill="none" stroke="#684498" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 182L251 182" fill="none" stroke="#684498" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="216" cy="182" r="5" fill="#684498" stroke="white" stroke-width="1"/>
+<text x="264" y="188" font-size="18" font-weight="700" text-anchor="start" style="fill:#684498">GPIO33</text>
+<text x="135" y="173" font-size="13.5" font-weight="680" text-anchor="start" style="fill:#684498">1.5 kΩ</text>
+<path d="M84 224L251 224" fill="none" stroke="#364653" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 182v12m0 20v10" fill="none" stroke="#684498" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="211" y="194" width="10" height="20" rx="2" fill="#f5e6c9" stroke="#684498" stroke-width="2" />
+<text x="224" y="211" font-size="13.5" font-weight="680" text-anchor="start" style="fill:#684498">2.2 kΩ</text>
+<circle cx="216" cy="224" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<text x="264" y="230" font-size="18" font-weight="700" text-anchor="start" style="fill:#364653">GND bus</text>
+</g>
+<g transform="translate(535 1559) scale(1)">
+<rect x="0" y="0" width="435" height="255" rx="11" fill="#f1f7f8" stroke="#c8dde1" stroke-width="1.5" />
+<text x="15" y="33" font-size="23" font-weight="750" text-anchor="start" style="fill:#285bb2">Right side</text>
+<g transform="translate(17 54) scale(0.7)">
+<rect x="0" y="0" width="117" height="49" rx="7" fill="#2e799e" stroke="#154661" stroke-width="2.8" />
+<circle cx="28" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="28" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M20 19L36 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 24L36 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 29L36 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="89" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M81 19L97 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 24L97 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 29L97 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="110" y="77" font-size="18" font-weight="700" text-anchor="start" style="fill:#445f69">HC-SR04</text>
+<text x="17" y="119" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">VCC</text>
+<text x="17" y="153" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">TRIG</text>
+<text x="17" y="188" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">ECHO</text>
+<text x="17" y="230" font-size="17" font-weight="760" text-anchor="start" style="fill:#152e37">GND</text>
+<path d="M84 113L251 113" fill="none" stroke="#b02b32" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="264" y="119" font-size="18" font-weight="700" text-anchor="start" style="fill:#b02b32">Buck 5 V</text>
+<path d="M84 147L251 147" fill="none" stroke="#285bb2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="264" y="153" font-size="18" font-weight="700" text-anchor="start" style="fill:#285bb2">GPIO18</text>
+<path d="M84 182L130 182" fill="none" stroke="#684498" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 182h8l5 -7 8 14 8 -14 8 14 5 -7h8" fill="none" stroke="#684498" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 182L251 182" fill="none" stroke="#684498" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="216" cy="182" r="5" fill="#684498" stroke="white" stroke-width="1"/>
+<text x="264" y="188" font-size="18" font-weight="700" text-anchor="start" style="fill:#684498">GPIO19</text>
+<text x="135" y="173" font-size="13.5" font-weight="680" text-anchor="start" style="fill:#684498">1.5 kΩ</text>
+<path d="M84 224L251 224" fill="none" stroke="#364653" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 182v12m0 20v10" fill="none" stroke="#684498" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="211" y="194" width="10" height="20" rx="2" fill="#f5e6c9" stroke="#684498" stroke-width="2" />
+<text x="224" y="211" font-size="13.5" font-weight="680" text-anchor="start" style="fill:#684498">2.2 kΩ</text>
+<circle cx="216" cy="224" r="5" fill="#364653" stroke="white" stroke-width="1"/>
+<text x="264" y="230" font-size="18" font-weight="700" text-anchor="start" style="fill:#364653">GND bus</text>
+</g>
+<rect x="71" y="1835" width="898" height="140" rx="10" fill="#f3f1f9" stroke="#ded4eb" stroke-width="1.2" />
+<rect x="91" y="1870" width="147" height="63" rx="7" fill="#68558b" stroke="#3e3159" stroke-width="2.7" />
+<circle cx="101" cy="1880" r="3.5" fill="#e2edef" stroke="#3e3159" stroke-width="1"/>
+<circle cx="228" cy="1880" r="3.5" fill="#e2edef" stroke="#3e3159" stroke-width="1"/>
+<circle cx="101" cy="1923" r="3.5" fill="#e2edef" stroke="#3e3159" stroke-width="1"/>
+<circle cx="228" cy="1923" r="3.5" fill="#e2edef" stroke="#3e3159" stroke-width="1"/>
+<text x="164.5" y="1908.5" font-size="20" font-weight="680" text-anchor="middle" style="fill:#ffffff">NEO-M9N</text>
+<rect x="97" y="1843" width="43" height="22" rx="4" fill="#e1b255" stroke="#896628" stroke-width="1.7" />
+<path d="M138 1854h35v16" fill="none" stroke="#8a681f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="188" y="1859" font-size="16" font-weight="630" text-anchor="start" style="fill:#735522">SMA antenna</text>
+<text x="368" y="1864" font-size="18" font-weight="740" text-anchor="start" style="fill:#684498">VCC</text>
+<path d="M457 1858L576 1858" fill="none" stroke="#684498" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="589" y="1864" font-size="18" font-weight="680" text-anchor="start" style="fill:#684498">DevKit 3V3</text>
+<text x="368" y="1894" font-size="18" font-weight="740" text-anchor="start" style="fill:#364653">GND</text>
+<path d="M457 1888L576 1888" fill="none" stroke="#364653" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="589" y="1894" font-size="18" font-weight="680" text-anchor="start" style="fill:#364653">GND bus</text>
+<text x="368" y="1924" font-size="18" font-weight="740" text-anchor="start" style="fill:#08746a">GPS TX</text>
+<path d="M457 1918L576 1918" fill="none" stroke="#08746a" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="589" y="1924" font-size="18" font-weight="680" text-anchor="start" style="fill:#08746a">GPIO16 · RX2</text>
+<text x="368" y="1954" font-size="18" font-weight="740" text-anchor="start" style="fill:#285bb2">GPS RX</text>
+<path d="M457 1948L576 1948" fill="none" stroke="#285bb2" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M576 1948L457 1948" fill="none" stroke="#285bb2" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="589" y="1954" font-size="18" font-weight="680" text-anchor="start" style="fill:#285bb2">GPIO17 · TX2</text>
+<text x="71" y="2000" font-size="17.2" font-weight="630" text-anchor="start" style="fill:#445f69">Each ECHO needs its own divider. Leave GPIO21/22 empty for phones. MPU6050 is unused.</text>
+<rect x="1018" y="1454" width="616" height="565" rx="22" fill="#ffffff" stroke="#c6d8dd" stroke-width="2" />
+<rect x="1041" y="1478" width="43" height="37" rx="10" fill="#daf1e8" stroke="none" stroke-width="1" />
+<text x="1062.5" y="1505" font-size="20" font-weight="800" text-anchor="middle" style="fill:#08746a">06</text>
+<text x="1098" y="1507" font-size="33" font-weight="740" text-anchor="start" style="fill:#152e37">Prove the drive</text>
+<rect x="1043" y="1532" width="564" height="118" rx="10" fill="#edf5f0" stroke="none" stroke-width="1" />
+<path d="M1063 1608h142m-119 4l-12 16h27Zm90 0l-12 16h27Z" fill="#a6c3cc" stroke="#4a6974" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1080" y="1571" width="106" height="28" rx="6" fill="#76aabc" stroke="#325d70" stroke-width="2" />
+<circle cx="1096" cy="1596" r="14" fill="#2f434a" stroke="#152d37" stroke-width="2"/>
+<circle cx="1096" cy="1596" r="5" fill="#9cb1b8" stroke="none" stroke-width="1"/>
+<circle cx="1171" cy="1596" r="14" fill="#2f434a" stroke="#152d37" stroke-width="2"/>
+<circle cx="1171" cy="1596" r="5" fill="#9cb1b8" stroke="none" stroke-width="1"/>
+<path d="M1107 1562L1159 1562" fill="none" stroke="#08746a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1226" y="1559" font-size="21" font-weight="760" text-anchor="start" style="fill:#152e37">Lift all four wheels.</text>
+<text x="1226" y="1586" font-size="17.2" font-weight="560" text-anchor="start" style="fill:#445f69">Verify motor voltage first.</text>
+<text x="1226" y="1609" font-size="17.2" font-weight="560" text-anchor="start" style="fill:#445f69">Connect one motor at a time.</text>
+<text x="1226" y="1632" font-size="17.2" font-weight="560" text-anchor="start" style="fill:#445f69">Keep the master switch in reach.</text>
+<rect x="1043" y="1662" width="564" height="111" rx="10" fill="#edf2f8" stroke="none" stroke-width="1" />
+<g transform="translate(1066 1672) scale(0.79)">
+<rect x="0" y="0" width="66" height="112" rx="10" fill="#214350" stroke="#102a33" stroke-width="2.6" />
+<rect x="7" y="11" width="52" height="87" rx="5" fill="#d7eada" stroke="none" stroke-width="1" />
+<path d="M8 97L28 42H38L58 97Z" fill="#c2a177" stroke="#d7eada" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M9 93l16 -43m30 44L40 50" fill="none" stroke="#4f9b70" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 84h47" fill="none" stroke="#aee6cd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="33" cy="6" r="2" fill="#9cb9c1" stroke="none" stroke-width="1"/>
+</g>
+<rect x="1068" y="1704" width="47" height="12" rx="2" fill="#ffffff" stroke="none" stroke-width="1" />
+<text x="1091" y="1713" font-size="8.5" font-weight="800" text-anchor="middle" style="fill:#285bb2">30%</text>
+<text x="1142" y="1689" font-size="21" font-weight="750" text-anchor="start" style="fill:#152e37">Use the 30% motor test</text>
+<a href="http://192.168.4.1/motor-test">
+<text x="1142" y="1715" font-size="18" font-weight="700" text-anchor="start" style="fill:#285bb2">192.168.4.1/motor-test</text>
+</a>
+<text x="1142" y="1742" font-size="17" font-weight="560" text-anchor="start" style="fill:#445f69">Join rover Wi-Fi. Tap your side’s Forward.</text>
+<rect x="1043" y="1785" width="564" height="123" rx="10" fill="#fcf1df" stroke="none" stroke-width="1" />
+<path d="M1062 1827h28l39 39h31m-98 0h28l39 -39h31" fill="none" stroke="#9b5709" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1063" cy="1827" r="4" fill="#ffffff" stroke="#9b5709" stroke-width="2"/>
+<circle cx="1063" cy="1866" r="4" fill="#ffffff" stroke="#9b5709" stroke-width="2"/>
+<circle cx="1160" cy="1827" r="4" fill="#ffffff" stroke="#9b5709" stroke-width="2"/>
+<circle cx="1160" cy="1866" r="4" fill="#ffffff" stroke="#9b5709" stroke-width="2"/>
+<text x="1184" y="1813" font-size="20" font-weight="760" text-anchor="start" style="fill:#152e37">Wrong way? Power off.</text>
+<text x="1184" y="1840" font-size="16.7" font-weight="570" text-anchor="start" style="fill:#664d2e">Swap only that motor’s two leads.</text>
+<text x="1184" y="1863" font-size="16.7" font-weight="570" text-anchor="start" style="fill:#664d2e">Repeat for each wheel. On forward,</text>
+<text x="1184" y="1886" font-size="16.7" font-weight="570" text-anchor="start" style="fill:#664d2e">the top of every tyre moves noseward.</text>
+<rect x="1043" y="1920" width="564" height="79" rx="9" fill="#eaf2f4" stroke="none" stroke-width="1" />
+<text x="1058" y="1947" font-size="18" font-weight="745" text-anchor="start" style="fill:#152e37">No spin? Check PWR and VIN under the pulse.</text>
+<text x="1058" y="1972" font-size="16.5" font-weight="560" text-anchor="start" style="fill:#445f69">Check the 10D switch, MODE, plug GND and motor pair.</text>
+<rect x="46" y="2041" width="1588" height="85" rx="13" fill="#12323c" stroke="none" stroke-width="1" />
+<text x="72" y="2079" font-size="30" font-weight="750" text-anchor="start" style="fill:#ffffff">Each part on the bench</text>
+<text x="72" y="2107" font-size="18" font-weight="510" text-anchor="start" style="fill:#bce6df">Use the top view to find the bay, then match that part’s close-up before wiring it.</text>
+<text x="1609" y="2087" font-size="17" font-weight="780" text-anchor="end" style="fill:#94dbc5">11 PARTS</text>
+<g transform="translate(46 2146) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">3S battery</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Rear tray · low and flat</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">01</text>
+<g transform="translate(94 106) scale(1.13)">
+<rect x="0" y="6" width="116" height="58" rx="9" fill="#eaba60" stroke="#694819" stroke-width="2.8" />
+<rect x="105" y="15" width="23" height="40" rx="4" fill="#b76c26" stroke="#694819" stroke-width="2" />
+<rect x="8" y="10" width="9" height="49" rx="3" fill="#f7d993" stroke="none" stroke-width="1" />
+<rect x="89" y="10" width="9" height="49" rx="3" fill="#f7d993" stroke="none" stroke-width="1" />
+<text x="59" y="44" font-size="25" font-weight="800" text-anchor="middle" style="fill:#362612">3S</text>
+<text x="110" y="27" font-size="16" font-weight="800" text-anchor="middle" style="fill:#362612">+</text>
+<text x="110" y="51" font-size="17" font-weight="800" text-anchor="middle" style="fill:#362612">−</text>
+</g>
+<rect x="76" y="176" width="174" height="9" rx="3" fill="#b6ced9" stroke="#577c8c" stroke-width="1.5" />
+<path d="M115 176v-64q0 -8 9 -8h7v72" fill="none" stroke="#364653" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M181 176v-64q0 -8 9 -8h7v72" fill="none" stroke="#364653" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239 137h31v-12h29" fill="none" stroke="#b02b32" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239 162h31v9h29" fill="none" stroke="#364653" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="299" y="116" width="31" height="64" rx="5" fill="#bd7f34" stroke="#674017" stroke-width="2.2" />
+<text x="345" y="136" font-size="17" font-weight="730" text-anchor="start" style="fill:#b02b32">Discharge +</text>
+<text x="345" y="176" font-size="17" font-weight="730" text-anchor="start" style="fill:#364653">Discharge −</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Lay pack flat. Thread two ≥300 mm straps.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">+ to fuse. − straight to ground bus.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Verify the discharge connector with a meter.</text>
+</g>
+<g transform="translate(580 2146) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Main fuse</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Rear fuse pad · close to battery +</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">02</text>
+<text x="35" y="118" font-size="17" font-weight="730" text-anchor="start" style="fill:#b02b32">Battery +</text>
+<text x="381" y="118" font-size="17" font-weight="730" text-anchor="start" style="fill:#b02b32">To rocker</text>
+<path d="M38 150L155 150" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 150L187 150" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="187" y="136" width="98" height="28" rx="10" fill="#fbe5d4" stroke="#b02b32" stroke-width="2.5" />
+<path d="M201 150h14l7 -6 13 12 7 -6h28" fill="none" stroke="#b02b32" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285 150L315 150" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 150L474 150" fill="none" stroke="#b02b32" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="176" y="170" width="122" height="9" rx="3" fill="#b5cbd6" stroke="#587987" stroke-width="1.5" />
+<path d="M193 170v-41h13v41m66 0v-41h13v41" fill="none" stroke="#364653" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Tie the holder to its pad. Leave cap access.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Fuse goes in series in the positive lead.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Confirm fuse and holder DC ratings.</text>
+</g>
+<g transform="translate(1114 2146) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Master rocker</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Rear cover cutout · bezel stays outside</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">03</text>
+<rect x="207" y="94" width="12" height="90" rx="0" fill="url(#cut)" stroke="#537c8a" stroke-width="2" />
+<rect x="188" y="112" width="24" height="57" rx="5" fill="#2e4652" stroke="#18303d" stroke-width="2" />
+<path d="M219 117h54v47h-54" fill="#95a9b4" stroke="#364653" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273 129L290 129" fill="none" stroke="#96652a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273 153L290 153" fill="none" stroke="#96652a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290 129h88v-21h91 M290 153h89v22h90" fill="none" stroke="#b02b32" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="101" font-size="15.5" font-weight="700" text-anchor="start" style="fill:#b02b32">From fuse</text>
+<text x="349" y="194" font-size="15.5" font-weight="700" text-anchor="start" style="fill:#b02b32">To switched + split</text>
+<text x="33" y="135" font-size="18" font-weight="710" text-anchor="start" style="fill:#364653">Push in</text>
+<path d="M38 153L176 153" fill="none" stroke="#364653" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Use the 22.5 × 12 mm cutout if it fits.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Use the two switched contacts in series.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Three tabs? Identify the switch pair first.</text>
+</g>
+<g transform="translate(46 2457) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">5 V buck converter</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Front tie carrier · keep both ends reachable</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">04</text>
+<rect x="122" y="105" width="276" height="61" rx="7" fill="#18675e" stroke="#104b46" stroke-width="2.7" />
+<rect x="129" y="124" width="32" height="26" rx="5" fill="#29414d" stroke="#14303b" stroke-width="1.5" />
+<circle cx="145" cy="137" r="7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M141.64 140.36L148.36 133.64" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="145" y="189" font-size="15.5" font-weight="700" text-anchor="middle" style="fill:#b02b32">VIN+</text>
+<rect x="190" y="124" width="32" height="26" rx="5" fill="#29414d" stroke="#14303b" stroke-width="1.5" />
+<circle cx="206" cy="137" r="7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M202.64 140.36L209.36 133.64" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="206" y="189" font-size="15.5" font-weight="700" text-anchor="middle" style="fill:#364653">VIN−</text>
+<rect x="297" y="124" width="32" height="26" rx="5" fill="#29414d" stroke="#14303b" stroke-width="1.5" />
+<circle cx="313" cy="137" r="7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M309.64 140.36L316.36 133.64" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="313" y="189" font-size="15.5" font-weight="700" text-anchor="middle" style="fill:#364653">VOUT−</text>
+<rect x="358" y="124" width="32" height="26" rx="5" fill="#29414d" stroke="#14303b" stroke-width="1.5" />
+<circle cx="374" cy="137" r="7" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M370.64 140.36L377.36 133.64" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="374" y="189" font-size="15.5" font-weight="700" text-anchor="middle" style="fill:#b02b32">VOUT+</text>
+<rect x="239" y="114" width="43" height="45" rx="5" fill="#4b7969" stroke="none" stroke-width="1" />
+<text x="261" y="143" font-size="14" font-weight="750" text-anchor="middle" style="fill:white">5 V</text>
+<path d="M47 137L126 137" fill="none" stroke="#b02b32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M398 137L477 137" fill="none" stroke="#b02b32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="31" y="117" font-size="15" font-weight="700" text-anchor="start" style="fill:#b02b32">Switched +</text>
+<text x="407" y="117" font-size="15" font-weight="700" text-anchor="start" style="fill:#b02b32">Logic only</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Strap to the carrier. Expose the terminals.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">VIN+ to switched +. Returns to the bus.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Probe VOUT+ / VOUT−. Confirm 5.0 V first.</text>
+</g>
+<g transform="translate(580 2457) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">ESP32 DevKit</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Rear carrier · face USB toward service access</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">05</text>
+<rect x="119" y="102" width="252" height="76" rx="10" fill="#b7d0db" stroke="#547987" stroke-width="2" />
+<rect x="153" y="112" width="174" height="52" rx="6" fill="#196556" stroke="#094738" stroke-width="2" />
+<rect x="166" y="121" width="49" height="34" rx="4" fill="#d4dfdc" stroke="#466e64" stroke-width="2" />
+<rect x="313" y="126" width="21" height="23" rx="3" fill="#b9cbd0" stroke="#173f44" stroke-width="2" />
+<circle cx="157" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="173" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="189" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="205" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="221" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="237" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="253" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="269" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="285" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="301" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="317" cy="115" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="157" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="173" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="189" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="205" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="221" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="237" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="253" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="269" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="285" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="301" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<circle cx="317" cy="161" r="2.1" fill="#d7e8b3" stroke="none" stroke-width="1"/>
+<rect x="228" y="99" width="9" height="83" rx="3" fill="#3a545b" stroke="none" stroke-width="1" />
+<rect x="287" y="99" width="9" height="83" rx="3" fill="#3a545b" stroke="none" stroke-width="1" />
+<text x="359" y="146" font-size="18" font-weight="740" text-anchor="start" style="fill:#364653">USB</text>
+<path d="M357 157L336 143" fill="none" stroke="#364653" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Use the rear carrier’s M3 holes and tie slots.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Buck to confirmed 5V input and bus GND.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Use one supply input during USB flashing.</text>
+</g>
+<g transform="translate(1114 2457) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">SmartElex 10D</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Front carrier · screw bank faces a service gap</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">06</text>
+<rect x="139" y="89" width="144" height="100" rx="8" fill="#c9dce2" stroke="#487785" stroke-width="2" />
+<rect x="159" y="100" width="104" height="78" rx="6" fill="#275447" stroke="#163f3c" stroke-width="2" />
+<circle cx="147" cy="96" r="4" fill="white" stroke="#285bb2" stroke-width="2"/>
+<circle cx="147" cy="182" r="4" fill="white" stroke="#285bb2" stroke-width="2"/>
+<circle cx="275" cy="96" r="4" fill="white" stroke="#285bb2" stroke-width="2"/>
+<circle cx="275" cy="182" r="4" fill="white" stroke="#285bb2" stroke-width="2"/>
+<circle cx="167" cy="108" r="4.8" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M164.696 110.304L169.304 105.696" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="167" cy="170" r="4.8" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M164.696 172.304L169.304 167.696" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255" cy="108" r="4.8" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M252.696 110.304L257.304 105.696" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255" cy="170" r="4.8" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M252.696 172.304L257.304 167.696" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M255 109l34 -9h28" fill="none" stroke="#08746a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276 181l22 -21h19" fill="none" stroke="#285bb2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="323" y="103" font-size="14.5" font-weight="710" text-anchor="start" style="fill:#08746a">Board holes</text>
+<text x="323" y="120" font-size="14.5" font-weight="710" text-anchor="start" style="fill:#08746a">49 × 58 mm</text>
+<text x="323" y="163" font-size="14.5" font-weight="710" text-anchor="start" style="fill:#285bb2">Deck holes</text>
+<text x="323" y="180" font-size="14.5" font-weight="710" text-anchor="start" style="fill:#285bb2">69 × 76 mm</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">M3 bolts at both patterns. Dry-fit first.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Center screws take VIN and GND. See 03.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">MODE 0011, 3V3 shunts, board switch ON.</text>
+</g>
+<g transform="translate(46 2768) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Four geared motors</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Front rocker saddles · rear motor rails</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">07</text>
+<path d="M112 157v21h196v-21m-175 21v8h155v-8" fill="#bdd3dd" stroke="#628896" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="117" y="103" width="169" height="61" rx="25" fill="#a3b5bb" stroke="#365360" stroke-width="2" />
+<rect x="261" y="110" width="42" height="46" rx="7" fill="#7c929f" stroke="#365360" stroke-width="2" />
+<rect x="301" y="124" width="47" height="17" rx="4" fill="#c8dadf" stroke="#365360" stroke-width="2" />
+<rect x="143" y="99" width="11" height="80" rx="3" fill="#36515c" stroke="none" stroke-width="1" />
+<rect x="221" y="99" width="11" height="80" rx="3" fill="#36515c" stroke="none" stroke-width="1" />
+<path d="M118 124H80l-23 14H35" fill="none" stroke="#08746a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 145H87l-30 19H35" fill="none" stroke="#285bb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="366" y="128" font-size="16" font-weight="730" text-anchor="start" style="fill:#364653">Two ties</text>
+<text x="366" y="152" font-size="16" font-weight="620" text-anchor="start" style="fill:#445f69">Shaft clear</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Tie each can to its saddle. Keep shafts clear.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Left pair to M1A/B. Right pair to M2A/B.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Lift wheels and prove each motor singly.</text>
+</g>
+<g transform="translate(580 2768) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Both HC‑SR04 sonars</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Side brackets · aluminium faces point outward</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">08</text>
+<g transform="translate(84 124) scale(0.86)">
+<rect x="0" y="0" width="117" height="49" rx="7" fill="#2e799e" stroke="#154661" stroke-width="2.8" />
+<circle cx="28" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="28" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M20 19L36 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 24L36 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 29L36 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="89" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M81 19L97 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 24L97 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 29L97 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(333 124) scale(0.86)">
+<rect x="0" y="0" width="117" height="49" rx="7" fill="#2e799e" stroke="#154661" stroke-width="2.8" />
+<circle cx="28" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="28" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M20 19L36 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 24L36 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 29L36 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="89" cy="24" r="20" fill="#c9d8df" stroke="#18445b" stroke-width="2.6"/>
+<circle cx="89" cy="24" r="13" fill="#607680" stroke="#edf5f6" stroke-width="2"/>
+<path d="M81 19L97 19" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 24L97 24" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81 29L97 29" fill="none" stroke="#b7c6cc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M91 110L47 110" fill="none" stroke="#08746a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M433 110L477 110" fill="none" stroke="#285bb2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M191 142h42m55 0h42" fill="none" stroke="#684498" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="232" y="126" width="56" height="36" rx="6" fill="#dcd0ee" stroke="#684498" stroke-width="2" />
+<text x="260" y="149" font-size="17" font-weight="780" text-anchor="middle" style="fill:#684498">× 2</text>
+<text x="135" y="185" font-size="15.5" font-weight="780" text-anchor="middle" style="fill:#08746a">LEFT</text>
+<text x="383" y="185" font-size="15.5" font-weight="780" text-anchor="middle" style="fill:#285bb2">RIGHT</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Use bracket holes. Try M3 × 12 and dry-fit.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Both take 5 V. Fit a divider on each ECHO.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">L 32/33, R 18/19. Test both side readings.</text>
+</g>
+<g transform="translate(1114 2768) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">GPS board + patch</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Receiver on its tray · patch flat on top of roof</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">09</text>
+<rect x="76" y="128" width="366" height="13" rx="4" fill="url(#cut)" stroke="#5c8797" stroke-width="2" />
+<rect x="108" y="151" width="134" height="31" rx="7" fill="#684498" stroke="#3d2d5c" stroke-width="2.7" />
+<circle cx="118" cy="161" r="3.5" fill="#e2edef" stroke="#3d2d5c" stroke-width="1"/>
+<circle cx="232" cy="161" r="3.5" fill="#e2edef" stroke="#3d2d5c" stroke-width="1"/>
+<circle cx="118" cy="172" r="3.5" fill="#e2edef" stroke="#3d2d5c" stroke-width="1"/>
+<circle cx="232" cy="172" r="3.5" fill="#e2edef" stroke="#3d2d5c" stroke-width="1"/>
+<text x="175.0" y="173.5" font-size="20" font-weight="680" text-anchor="middle" style="fill:#ffffff">NEO-M9N</text>
+<rect x="342" y="101" width="74" height="22" rx="5" fill="#e6bc62" stroke="#84632c" stroke-width="2" />
+<path d="M237 166h42q13 0 13 -11v-24q0 -18 19 -18h31" fill="none" stroke="#86662d" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="78" y="117" font-size="15.5" font-weight="680" text-anchor="start" style="fill:#445f69">Roof</text>
+<text x="379" y="96" font-size="16.5" font-weight="740" text-anchor="middle" style="fill:#9b5709">Sky ↑</text>
+<text x="333" y="178" font-size="16.5" font-weight="680" text-anchor="start" style="fill:#9b5709">SMA coax</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Tie receiver down. Keep the roof patch flat.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">3V3 and GND. TX → GPIO16. RX ← GPIO17.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Run the coax through its slot with slack.</text>
+</g>
+<g transform="translate(46 3079) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Android phone mount</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Path phone on mast · second phone optional</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">10</text>
+<g transform="translate(161 91) scale(0.88)">
+<rect x="0" y="0" width="66" height="112" rx="10" fill="#214350" stroke="#102a33" stroke-width="2.6" />
+<rect x="7" y="11" width="52" height="87" rx="5" fill="#d7eada" stroke="none" stroke-width="1" />
+<path d="M8 97L28 42H38L58 97Z" fill="#c2a177" stroke="#d7eada" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M9 93l16 -43m30 44L40 50" fill="none" stroke="#4f9b70" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 84h47" fill="none" stroke="#aee6cd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="33" cy="6" r="2" fill="#9cb9c1" stroke="none" stroke-width="1"/>
+</g>
+<rect x="156" y="150" width="67" height="8" rx="3" fill="#216d60" stroke="none" stroke-width="1" />
+<path d="M153 190h77m-42 0v-18" fill="none" stroke="#364653" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 112L346 112" fill="none" stroke="#08746a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M318 123l67 41m-64 -39l28 65" fill="none" stroke="#08746a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357 135l43 33m-58 -8l17 26" fill="none" stroke="#69aa86" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="241" y="103" font-size="15.5" font-weight="730" text-anchor="start" style="fill:#08746a">Rear lens</text>
+<text x="383" y="116" font-size="16" font-weight="750" text-anchor="start" style="fill:#08746a">Lane</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">M3 × 6 edge screws + captive nuts for feet.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Join GreenGuard-Rover Wi-Fi on the phone.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Start camera, then Start rover when ready.</text>
+</g>
+<g transform="translate(580 3079) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Ground and wire joins</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">Covered bus · separate motor and signal bundles</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<text x="499" y="37" font-size="17" font-weight="820" text-anchor="end" style="fill:#08746a">11</text>
+<rect x="88" y="104" width="343" height="48" rx="8" fill="#304a55" stroke="#18333e" stroke-width="2" />
+<circle cx="116" cy="125" r="10" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M111.2 129.8L120.8 120.2" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116 139L116 166" fill="none" stroke="#364653" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="183" cy="125" r="10" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M178.2 129.8L187.8 120.2" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183 139L183 166" fill="none" stroke="#364653" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="125" r="10" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M245.2 129.8L254.8 120.2" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250 139L250 166" fill="none" stroke="#684498" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="317" cy="125" r="10" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M312.2 129.8L321.8 120.2" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317 139L317 166" fill="none" stroke="#684498" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="384" cy="125" r="10" fill="#cddce1" stroke="#283d46" stroke-width="2"/>
+<path d="M379.2 129.8L388.8 120.2" fill="none" stroke="#334d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M384 139L384 166" fill="none" stroke="#684498" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116" y="185" font-size="14.5" font-weight="680" text-anchor="middle" style="fill:#364653">Pack −</text>
+<text x="183" y="185" font-size="14.5" font-weight="680" text-anchor="middle" style="fill:#364653">10D GND</text>
+<text x="250" y="185" font-size="14.5" font-weight="680" text-anchor="middle" style="fill:#364653">Buck −</text>
+<text x="317" y="185" font-size="14.5" font-weight="680" text-anchor="middle" style="fill:#364653">DevKit</text>
+<text x="384" y="185" font-size="14.5" font-weight="680" text-anchor="middle" style="fill:#364653">Sensors</text>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOUNT</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Fix the insulated bus to the deck.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">WIRE</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Use a direct return from 10D power GND.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">CHECK</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Heat‑shrink splices. Crimp, clamp, tug-test.</text>
+</g>
+<g transform="translate(1114 3079) scale(1)">
+<rect x="0" y="0" width="520" height="294" rx="14" fill="#ffffff" stroke="#c6d8dd" stroke-width="1.8" />
+<text x="20" y="37" font-size="28" font-weight="740" text-anchor="start" style="fill:#152e37">Meter and motor checks</text>
+<text x="20" y="65" font-size="17" font-weight="620" text-anchor="start" style="fill:#445f69">With the wheels raised and the motor feed qualified</text>
+<rect x="18" y="80" width="484" height="118" rx="9" fill="#edf4f4" stroke="none" stroke-width="1" />
+<g transform="translate(109 94) scale(1)">
+<rect x="0" y="0" width="77" height="82" rx="7" fill="#d48b39" stroke="#805529" stroke-width="2" />
+<rect x="8" y="8" width="61" height="26" rx="4" fill="#e4f0d1" stroke="#4d6350" stroke-width="2" />
+<text x="38.5" y="27" font-size="16" font-weight="740" text-anchor="middle" style="fill:#304c36">5.00</text>
+<circle cx="39" cy="52" r="11" fill="#4c5c60" stroke="#182e34" stroke-width="2"/>
+<path d="M39 52L44 46" fill="none" stroke="#fff8eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16" cy="73" r="4" fill="#364653" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="73" r="4" fill="#b02b32" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(321 94) scale(1)">
+<rect x="0" y="0" width="77" height="82" rx="7" fill="#d48b39" stroke="#805529" stroke-width="2" />
+<rect x="8" y="8" width="61" height="26" rx="4" fill="#e4f0d1" stroke="#4d6350" stroke-width="2" />
+<text x="38.5" y="27" font-size="16" font-weight="740" text-anchor="middle" style="fill:#304c36">7–12</text>
+<circle cx="39" cy="52" r="11" fill="#4c5c60" stroke="#182e34" stroke-width="2"/>
+<path d="M39 52L44 46" fill="none" stroke="#fff8eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16" cy="73" r="4" fill="#364653" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="73" r="4" fill="#b02b32" stroke="none" stroke-width="1"/>
+</g>
+<text x="147" y="194" font-size="15" font-weight="740" text-anchor="middle" style="fill:#364653">VOUT+ / VOUT−</text>
+<text x="359" y="194" font-size="15" font-weight="740" text-anchor="middle" style="fill:#364653">10D VIN / GND</text>
+<path d="M125 167l-29 12h-31 M168 167l28 12h33 M337 167l-28 12h-31 M379 167l29 12h36" fill="none" stroke="#364653" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="21" y="226" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">LOGIC</text>
+<text x="109" y="226" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Check the buck with the motor feed open.</text>
+<text x="21" y="253" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">MOTOR</text>
+<text x="109" y="253" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Measure VIN–GND during a brief pulse.</text>
+<text x="21" y="280" font-size="15.5" font-weight="790" text-anchor="start" style="fill:#08746a">ISOLATE</text>
+<text x="109" y="280" font-size="17" font-weight="540" text-anchor="start" style="fill:#152e37">Swap a known-good motor across channels.*</text>
+</g>
+<rect x="46" y="3398" width="1588" height="48" rx="10" fill="#12323c" stroke="none" stroke-width="1" />
+<text x="69" y="3428" font-size="17" font-weight="780" text-anchor="start" style="fill:#98dfc6">*POWER OFF FIRST</text>
+<text x="264" y="3428" font-size="18.2" font-weight="550" text-anchor="start" style="fill:#ffffff">Fault moves with motor → inspect that motor and its leads. Fault stays on one channel → inspect that channel’s terminals and S/D wires.</text>
+<text x="49" y="3480" font-size="17" font-weight="580" text-anchor="start" style="fill:#445f69">Use the 30% motor test first. Secure and label the wiring after the wheels pass.</text>
+<a href="https://www.manualslib.com/manual/3288589/Smartelex-10d.html?page=5">
+<text x="908" y="3480" font-size="16" font-weight="700" text-anchor="start" style="fill:#285bb2">10D terminals &amp; shunts</text>
+</a>
+<a href="https://www.manualslib.com/manual/3288589/Smartelex-10d.html?page=9">
+<text x="1131" y="3480" font-size="16" font-weight="700" text-anchor="start" style="fill:#285bb2">MODE table</text>
+</a>
+<a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html#power-supply-options">
+<text x="1264" y="3480" font-size="16" font-weight="700" text-anchor="start" style="fill:#285bb2">DevKit power</text>
+</a>
+<a href="https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/03/SmartElex-TPS565201DDCR-Buck-Module-5V-5A-manual-.pdf#page=2">
+<text x="1418" y="3480" font-size="16" font-weight="700" text-anchor="start" style="fill:#285bb2">5 V buck labels</text>
+</a>
+</svg>

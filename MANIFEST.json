@@ -1,0 +1,965 @@
+{
+  "snapshot": "2026-12-10",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 77,
+      "sha256": "d766ff2ea29560c6c9963887b74310e9515d5ba042bf684748da8b887ffbb526"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 132,
+      "sha256": "7d53ef338896d81becc0804ed1814a00560c3602ab4f3b92a6b2659f011eceab"
+    },
+    {
+      "path": "cad/jgb37-520-bracket/GreenGuard_JGB37-520_Motor_Bracket.step",
+      "bytes": 40529,
+      "sha256": "7d1be87e860f503703ccfa30a416964cdc1f4ef017c7e1a8245a95db3e66141a"
+    },
+    {
+      "path": "cad/jgb37-520-bracket/GreenGuard_JGB37-520_Motor_Bracket.stl",
+      "bytes": 360684,
+      "sha256": "8db11544f7a9669c61b0aa7c910a830d63eef87a43cc68548c88ba4efc9025a5"
+    },
+    {
+      "path": "cad/jgb37-520-bracket/README.md",
+      "bytes": 1597,
+      "sha256": "3f86afce91213e3d5d59d1e472a97b34ceb43585f5d325deb587180ae991cfba"
+    },
+    {
+      "path": "cad/neptune-assembly/assembly_interference_report.json",
+      "bytes": 157,
+      "sha256": "e78b5c546c2f3771a089d37309b20b2de54a25cc34e38d70b16f9fee4667a02e"
+    },
+    {
+      "path": "cad/neptune-assembly/baseline/R5_Mast_Assembly.FCStd",
+      "bytes": 260671,
+      "sha256": "98f88e2e49ae3d99839ad8602ee75e7861938c79b8dae8d3fbdf56f1b4ef21e8"
+    },
+    {
+      "path": "cad/neptune-assembly/build_joint_test.py",
+      "bytes": 847,
+      "sha256": "76597410c142bc4605c9f5613ae8aa205ce7a746b3b69acc34b624f21752eb95"
+    },
+    {
+      "path": "cad/neptune-assembly/build_mast_test.py",
+      "bytes": 709,
+      "sha256": "1f94e4e4f745733a45c9c178c1d315c895e23cb2fbf1cda42bef6e1a6cf237c3"
+    },
+    {
+      "path": "cad/neptune-assembly/build_neptune.py",
+      "bytes": 4341,
+      "sha256": "315ed7216ad05106b95c5e758f9267106b9122b34ad6db119ae729937d606c83"
+    },
+    {
+      "path": "cad/neptune-assembly/check_assembly.py",
+      "bytes": 1021,
+      "sha256": "e674e703dc05cdf855156a04904d2cdbdb874221baab4dafc1cc7d7380461ab0"
+    },
+    {
+      "path": "cad/neptune-assembly/check_meshes.py",
+      "bytes": 730,
+      "sha256": "1ced4891776970ca0c93e5cd945abe7375241f5d8fbc7c3cdde374213bcd64ce"
+    },
+    {
+      "path": "cad/neptune-assembly/check_splice.py",
+      "bytes": 1971,
+      "sha256": "bed77f4002911faa043fc1803298f02258e313abfdc338a3bc7548236fe0da9e"
+    },
+    {
+      "path": "cad/neptune-assembly/check_splice_tools.py",
+      "bytes": 843,
+      "sha256": "389316c246a005a308ba4e745b925903869402073949bf5f6ac393a91fafcc8e"
+    },
+    {
+      "path": "cad/neptune-assembly/GreenGuard_Neptune3Pro_Assembly_REVIEW.FCStd",
+      "bytes": 295956,
+      "sha256": "181a1c316a07b95295d826b5036bdac692cd7ef3c750f1b603aa8401cf452d60"
+    },
+    {
+      "path": "cad/neptune-assembly/GreenGuard_Neptune3Pro_Assembly_REVIEW.step",
+      "bytes": 1696204,
+      "sha256": "96e6d668c24c1404790fef74094e0541e67c2c2b60150e0181d48d0fa4619727"
+    },
+    {
+      "path": "cad/neptune-assembly/initial_geometry_report.json",
+      "bytes": 2733,
+      "sha256": "7aa5fd6e8f95575821aceb0c9413f9b0e77bd5655e836935fa8fd0522bcc2a44"
+    },
+    {
+      "path": "cad/neptune-assembly/MAST_BASELINE_README.md",
+      "bytes": 5320,
+      "sha256": "f5670b477a1b0cea03a4fec2f3a21a94e169e139d3e6d0c675d4b19028fdadca"
+    },
+    {
+      "path": "cad/neptune-assembly/mesh_validation_report.json",
+      "bytes": 3190,
+      "sha256": "f79498d1d63946d4af6c60338806fa62289ed33f050c31be9b5861feb0be919a"
+    },
+    {
+      "path": "cad/neptune-assembly/neptune_assembly_review.png",
+      "bytes": 63653,
+      "sha256": "cf92bb6a0e0c7f83d2a1269f32b5b50dc501652bfe02d1c61c77243fb0e6f2c7"
+    },
+    {
+      "path": "cad/neptune-assembly/optional_joint_test/TEST_Printed_Mast_Lower_16mm.stl",
+      "bytes": 53284,
+      "sha256": "fff67c4b6392970e8ebd52b92cccf513b63b226fd79c11024e731fd4e5646ff6"
+    },
+    {
+      "path": "cad/neptune-assembly/optional_joint_test/TEST_Printed_Mast_Upper_And_Phone_Carrier.stl",
+      "bytes": 24684,
+      "sha256": "c63e1baf27d0ee36bfc690a9cd17a74b49bd3c641a6868f665b528b0e2322feb"
+    },
+    {
+      "path": "cad/neptune-assembly/optional_joint_test/TEST_Splice_Front.stl",
+      "bytes": 34284,
+      "sha256": "d730b8d66f3fe23645ddf437befdfc62b8079c3f750e19a5546ef12cd8d4f352"
+    },
+    {
+      "path": "cad/neptune-assembly/optional_joint_test/TEST_Splice_Rear.stl",
+      "bytes": 40684,
+      "sha256": "4de654728c039914cef99e8e8e2512beaf713a506b470f503917f515d3756148"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Front_Rocker_With_Metal_Bracket_Platforms.stl",
+      "bytes": 129484,
+      "sha256": "036260cc3ac80ae9417e387c8adf1a319bdb3298e818c6bf7eb4177d2b2e3a0d"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Main_Chassis_Front_With_Key_Sockets.stl",
+      "bytes": 1215184,
+      "sha256": "04d9e906477605d81c28cd58e4ed39f22885d3ff7f0df2698145a76e15d2aae9"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Main_Chassis_Rear_With_Alignment_Keys.stl",
+      "bytes": 474884,
+      "sha256": "ae3800e1445c752b8f938390202d79dc229537c0c63db6a74dac80de467ecbfc"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Mast_Removable_Clamp_Jaw.stl",
+      "bytes": 58484,
+      "sha256": "acf38e1d716ade3f76f76f3570de946b331b4646c3b7fc379005266f370893b1"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Printed_Mast_Lower_16mm.stl",
+      "bytes": 52884,
+      "sha256": "87c27710b3c1b0a27d9e41bfd966d9b89596c76181543f52c71b1c4a69e84f71"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Printed_Mast_Upper_And_Phone_Carrier.stl",
+      "bytes": 84484,
+      "sha256": "7c39f412d614abbbe908446603c318b93f1043b41f872bf694a3537b8e3231c0"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Printed_Phone_Adjustable_Jaw.stl",
+      "bytes": 26284,
+      "sha256": "d75ebf3d00ae5d11824633d1c8f1b43911192dd39254d95a21b4a8038107d644"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Sculpted_Cover_Front.stl",
+      "bytes": 61884,
+      "sha256": "06294241d77bcf8e0b4c817e5d0b79500e771d6c3b5bffeff05e7bd10e838a77"
+    },
+    {
+      "path": "cad/neptune-assembly/parts/Sculpted_Cover_Rear.stl",
+      "bytes": 126884,
+      "sha256": "629006bee0673440bdf2e3cf52b72648e407a6ffdda983e312adc2f83cd70cb4"
+    },
+    {
+      "path": "cad/neptune-assembly/READ_FIRST.md",
+      "bytes": 7030,
+      "sha256": "9a423d0385a73a57ada4d2cc9ebe8f6e2d713a9036838e0d6442806d08a63777"
+    },
+    {
+      "path": "cad/neptune-assembly/slice_study/gcode_bounds_report.json",
+      "bytes": 2074,
+      "sha256": "a5c03651ac19e2dae5989d585293cbd3a7e75372033464291a3e4938b9c6aca6"
+    },
+    {
+      "path": "cad/neptune-assembly/slice_study/geometry_check_center.def.json",
+      "bytes": 79902,
+      "sha256": "15ec233961060530d364053a63a7fc3068376ce5e9bfd5a47ede9eab1940f1b5"
+    },
+    {
+      "path": "cad/neptune-assembly/slice_study/slice_report.json",
+      "bytes": 3208,
+      "sha256": "b443ac24196502568512652ae08fe84ef4f935f31e20d80a41a3c0a63c02397d"
+    },
+    {
+      "path": "cad/neptune-assembly/splice_clearance_report.json",
+      "bytes": 176,
+      "sha256": "b7dfdfa34c8a6b5c2a4a337bf7ea2127048e2db71f3cae7002565b75a89f6280"
+    },
+    {
+      "path": "cad/neptune-assembly/splice_tool_access_report.json",
+      "bytes": 1122,
+      "sha256": "e78b303fb5708c9f7f00ce009dbbb906b9154c2f68b21f594334a23b7a451272"
+    },
+    {
+      "path": "cad/neptune-assembly/steel_splice_drawing.svg",
+      "bytes": 1088,
+      "sha256": "b493e2205444d17bdba2827cae4725996db295e2d73fb025f033fbd17d659d54"
+    },
+    {
+      "path": "cad/print-ready/01_Chassis_Front_Tub.stl",
+      "bytes": 3836684,
+      "sha256": "088242fb8f725421f6cf9444765c67d84283322926e645a9dd498469728a90ee"
+    },
+    {
+      "path": "cad/print-ready/02_Chassis_Front_Under_Rail_Frame.stl",
+      "bytes": 142184,
+      "sha256": "15cb11a84ba5d50753d9b64a0be11108330d785cf911a64eb539d4ad5661e571"
+    },
+    {
+      "path": "cad/print-ready/03_front pivot hanger A done.stl",
+      "bytes": 34484,
+      "sha256": "1097afbd19b7fb97006677e7fdcf2754981d8ac130cf0663cf1f18d041df7b1a"
+    },
+    {
+      "path": "cad/print-ready/04_Chassis_Front_Pivot_Hanger_B_outer.stl",
+      "bytes": 37884,
+      "sha256": "2174a43eb04f88e6db4a608212d966b7a977fadd8b27291044df206a23c21006"
+    },
+    {
+      "path": "cad/print-ready/05_Chassis_Rear_Tub.stl",
+      "bytes": 1960384,
+      "sha256": "113d539fad0a7ed9837df079d8dd055abe291d1d643bf17e54080c2586792462"
+    },
+    {
+      "path": "cad/print-ready/06_Chassis_Rear_Under_U_Rail.stl",
+      "bytes": 61684,
+      "sha256": "cbd396802d420d80e6f1f502ce0086cc76b087a33b923f9c1a4f1e7858103c4a"
+    },
+    {
+      "path": "cad/print-ready/07_Chassis_Rear_Motor_Pod_A.stl",
+      "bytes": 92484,
+      "sha256": "e244d009ecb427a8598d5d97626e906d837d51f3750d9b0f798771ef724ea64d"
+    },
+    {
+      "path": "cad/print-ready/08_Chassis_Rear_Motor_Pod_B.stl",
+      "bytes": 92484,
+      "sha256": "c787c10c4ab7d8502caf4d51a04051645b8f744f619415d958d17b89bb75975c"
+    },
+    {
+      "path": "cad/print-ready/09_Front_Rocker.stl",
+      "bytes": 132784,
+      "sha256": "cc11b6454eb7e8ade409f064c896da2e4e3f7ed9e0fda254db14ef547e855512"
+    },
+    {
+      "path": "cad/print-ready/10_Cover_Front.stl",
+      "bytes": 61884,
+      "sha256": "7a70dd6f25e0282396fd2d1a05ee0432a8503ba39be2580bbabb9498b762757a"
+    },
+    {
+      "path": "cad/print-ready/11_Cover_Rear done.stl",
+      "bytes": 126884,
+      "sha256": "680182c5d253ec4ec7d17da4cdcd72b8fd96ccd2be5364d5fd86a64642edd5cb"
+    },
+    {
+      "path": "cad/print-ready/12_Mast_Lower.stl",
+      "bytes": 57384,
+      "sha256": "4e06fe33a1209c497da67b38e60e8652f5b0c94dc6f6b6264c4fd429ff294676"
+    },
+    {
+      "path": "cad/print-ready/13_Mast_Upper_And_Phone_Carrier.stl",
+      "bytes": 121284,
+      "sha256": "975dae45b90f2ec09ba9b54d8be96b8e847a69e8a32879ff091372b0e93c5b53"
+    },
+    {
+      "path": "cad/print-ready/14_Phone_Fixed_Jaw.stl",
+      "bytes": 20784,
+      "sha256": "6c154abf2d898319297ed186d8abe2c90e36b2031d3d5f48d958114731a72fd4"
+    },
+    {
+      "path": "cad/print-ready/15_Mast_Clamp_Jaw.stl",
+      "bytes": 58484,
+      "sha256": "e27d34ce924edceecc4383c28c0238fe2e787d0a9fda489a61e3c586a3778fc1"
+    },
+    {
+      "path": "cad/print-ready/16_Phone_Adjustable_Jaw.stl",
+      "bytes": 26284,
+      "sha256": "66ed58fab88d4c58a5dc259fa3f044f592498d68422b7cf2415e9ffa50a2121a"
+    },
+    {
+      "path": "cad/print-ready/17_Chassis_Alignment_Key_x2.stl",
+      "bytes": 1084,
+      "sha256": "7112a205eaf12c533ebd26f05e94f8f2389b3880943d96124665f61e0ca5ad7f"
+    },
+    {
+      "path": "cad/print-ready/PARTS_AND_ASSEMBLY.txt",
+      "bytes": 13185,
+      "sha256": "dab02e89febdafe935e23baccfe59ab8b05197ab219f192775990da41636c930"
+    },
+    {
+      "path": "cad/print-ready/previews/00_ALL_PARTS_on_bed.png",
+      "bytes": 229796,
+      "sha256": "e49ea0f94501858845aa52e1b02cee418eb19d6a56c91466bd2465937dca64ac"
+    },
+    {
+      "path": "cad/print-ready/previews/01_Chassis_Front_Tub.png",
+      "bytes": 271343,
+      "sha256": "9c1c52f5c3d9f632f4d9e24f2c60cc436afb18aa374dfa3f8c52bf1c89f811ee"
+    },
+    {
+      "path": "cad/print-ready/previews/02_Chassis_Front_Under_Rail_Frame.png",
+      "bytes": 169102,
+      "sha256": "c17af1325164abc0f81234096c3379e540c87277d7452364fe230c25d6d42b91"
+    },
+    {
+      "path": "cad/print-ready/previews/03_Chassis_Front_Pivot_Hanger_A_inner.png",
+      "bytes": 155022,
+      "sha256": "913d6aff38044f131847adcaf06ed16d3a197ed43810feaad110a82a63f434b7"
+    },
+    {
+      "path": "cad/print-ready/previews/04_Chassis_Front_Pivot_Hanger_B_outer.png",
+      "bytes": 159154,
+      "sha256": "87f776896c2a50f42bb7f32ba9c11064fc4b60af6910c606c20ba7a0b28fafac"
+    },
+    {
+      "path": "cad/print-ready/previews/05_Chassis_Rear_Tub.png",
+      "bytes": 202410,
+      "sha256": "eb68ed8052187876cfb8cf2cb193c3056772d04d8922e7d223c63baa4946ca69"
+    },
+    {
+      "path": "cad/print-ready/previews/06_Chassis_Rear_Under_U_Rail.png",
+      "bytes": 173579,
+      "sha256": "1ce83cd15bd4c6453ef9f12a8a41c45efc9f4eec04a1acc6fe554fe5dd94ccf9"
+    },
+    {
+      "path": "cad/print-ready/previews/07_Chassis_Rear_Motor_Pod_A.png",
+      "bytes": 142230,
+      "sha256": "7eda87481a0875dacdc61d6f8d34e3c589ac5f42a8d070f32884200ed757401b"
+    },
+    {
+      "path": "cad/print-ready/previews/08_Chassis_Rear_Motor_Pod_B.png",
+      "bytes": 139652,
+      "sha256": "392b1bd2a5e6ef8d9e6f51de80bc37cfd5adbc3c853a30d5a2f5312ab09f927c"
+    },
+    {
+      "path": "cad/print-ready/previews/09_Front_Rocker.png",
+      "bytes": 161673,
+      "sha256": "b30d0b966c93d97116cd95e33afc08a1a7671a7e42df64cb2eb4ef886753d363"
+    },
+    {
+      "path": "cad/print-ready/previews/10_Cover_Front.png",
+      "bytes": 148524,
+      "sha256": "7de49e8452cea13c745c1dc9b3fdfca1de4b1d66865f1e040fc472ea768f632b"
+    },
+    {
+      "path": "cad/print-ready/previews/11_Cover_Rear.png",
+      "bytes": 167060,
+      "sha256": "1e2d629816511f63ad1abc59064d7149692f13c6e27d7043e1edfdf2598ba216"
+    },
+    {
+      "path": "cad/print-ready/previews/12_Mast_Lower.png",
+      "bytes": 143860,
+      "sha256": "c365f3f3b0752dce346074d02ebc2edbeceda9130df8163842053a6df0080841"
+    },
+    {
+      "path": "cad/print-ready/previews/13_Mast_Upper_And_Phone_Carrier.png",
+      "bytes": 147509,
+      "sha256": "9cba4e40e78f575f65a9c46dbd0bf9aebbd281bd6c6e311622820937682e65b6"
+    },
+    {
+      "path": "cad/print-ready/previews/14_Phone_Fixed_Jaw.png",
+      "bytes": 121773,
+      "sha256": "7aa2c82d52110e1e5239ca1882a97adfe7f733b6c29179f5e9c7f8307bbebcd9"
+    },
+    {
+      "path": "cad/print-ready/previews/15_Mast_Clamp_Jaw.png",
+      "bytes": 192826,
+      "sha256": "a785c042bda9d33625e0dd24cfd7d616dc68f3e5c741e1ded9eee6f1cd7c44f0"
+    },
+    {
+      "path": "cad/print-ready/previews/16_Phone_Adjustable_Jaw.png",
+      "bytes": 132501,
+      "sha256": "0a056211dbe69cd8796447963e4668984de0685deced8eb9b10a7e5d9900776e"
+    },
+    {
+      "path": "cad/print-ready/previews/17_Chassis_Alignment_Key_x2.png",
+      "bytes": 130348,
+      "sha256": "c281c1f604ec7aa1af9f200a9e0929d2e061bdc3cf763f4d982cb36e08e08d66"
+    },
+    {
+      "path": "cad/print-ready/report.txt",
+      "bytes": 1509,
+      "sha256": "44d2d24358a8d1eadf10db8a4037d4a37b44e4ec1aa51aba203087193cf4621b"
+    },
+    {
+      "path": "docs/hardware/CURRENT_ORDER_SNAPSHOT_2026-11-15.md",
+      "bytes": 4757,
+      "sha256": "ffd0ad82ea35b7b57e53a733d2b1de99a2d083ecf7063801275bcb863c43ad39"
+    },
+    {
+      "path": "docs/hardware/GreenGuard_Electronics_One_Part_Per_Page.pdf",
+      "bytes": 2110999,
+      "sha256": "b27a44f57afc5c334153a9bd5dd2cf74dc08af4ff7f86f9a25c43cf490541846"
+    },
+    {
+      "path": "docs/hardware/GreenGuard_Phone_Rover_Assembly.svg",
+      "bytes": 105454,
+      "sha256": "81412cb68d92bc2b0539b9e43fa6b5a4fba44ed32edd632bb840ae3db396aa0f"
+    },
+    {
+      "path": "docs/hardware/GreenGuard_Wiring_Handoff.md",
+      "bytes": 16151,
+      "sha256": "21a899dbf96b8ccb1a3b91d5344f44d3e9dc4227026f12e8a549bd2e38e7395a"
+    },
+    {
+      "path": "docs/hardware/PARTS.md",
+      "bytes": 2666,
+      "sha256": "1a46e537feb52be6f02b8c5c57071d18ce2a17de7d0f8df1b91d05c5e4d8255c"
+    },
+    {
+      "path": "docs/hardware/WIRING.md",
+      "bytes": 3292,
+      "sha256": "a1a390667d27a9221a0c6e62c8783e00b4c480f1e35505040cd25a562671cd9a"
+    },
+    {
+      "path": "firmware/greenguard_current/common/guidance_wire.h",
+      "bytes": 3776,
+      "sha256": "7a2253974598fed3dd94aaee58da2717ea31a6c3496f14e0d18c0b5fefbc1f70"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardPath/GreenGuardPath.ino",
+      "bytes": 7768,
+      "sha256": "c8861e54c54ad94ad0ee10c78fbbd63bde2dc5aecad27b4d100ab13b00d9b4a5"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardPath/guidance_wire.h",
+      "bytes": 3776,
+      "sha256": "7a2253974598fed3dd94aaee58da2717ea31a6c3496f14e0d18c0b5fefbc1f70"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardPathAiThinker/platformio.ini",
+      "bytes": 194,
+      "sha256": "c3cfb063c4ac17af9f2a41b8c41610a95a4540431198ffc4815c79be08873dac"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardPathAiThinker/README.md",
+      "bytes": 459,
+      "sha256": "3617dc0d23c66540ecc0a50a889109e3d49c71585c30ed9c1a63529a2e727bf3"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardPathAiThinker/src/guidance_wire.h",
+      "bytes": 3776,
+      "sha256": "7a2253974598fed3dd94aaee58da2717ea31a6c3496f14e0d18c0b5fefbc1f70"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardPathAiThinker/src/main.cpp",
+      "bytes": 6848,
+      "sha256": "14358155effe92ae8c3287ce48acf745a46e992d076dc58f8846f2bc800424d8"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardRover/GreenGuardRover.ino",
+      "bytes": 23030,
+      "sha256": "919ab0221f5a216c21bc4d5efc763ea4b193c0ffe94f354e8a79dd2730a528f1"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardRover/guidance_wire.h",
+      "bytes": 3776,
+      "sha256": "7a2253974598fed3dd94aaee58da2717ea31a6c3496f14e0d18c0b5fefbc1f70"
+    },
+    {
+      "path": "firmware/greenguard_current/GreenGuardRover/rover_wifi.h",
+      "bytes": 40948,
+      "sha256": "bd1ea881b145f2f8718a4e343d667e8c83e9c892f38c4348437aa703d3abe432"
+    },
+    {
+      "path": "firmware/greenguard_current/README.md",
+      "bytes": 10877,
+      "sha256": "874f7771e85aa1682f85a62a9c20fe561f23fcf42a7ac0b680dfe6c7ec9e4241"
+    },
+    {
+      "path": "firmware/greenguard_current/tests/remote_contract.cpp",
+      "bytes": 2571,
+      "sha256": "f3c0cc6f1873296a5697678234b866797929afe4adb09d3d3e7bd855db083f58"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    {
+      "path": "LICENSES/CERN-OHL-P-2.0.txt",
+      "bytes": 8855,
+      "sha256": "eeecc593866fa1c3b80189c7e3dc0ceb77740557fa92f81771f891cc54c579cb"
+    },
+    {
+      "path": "LICENSES/LICENSE_SCOPE.md",
+      "bytes": 738,
+      "sha256": "0a645caae81cd971e14a5be3b0d0d32a5a98efd8023cd9c15c607afc8df75184"
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "bytes": 1072,
+      "sha256": "2a8b7b3cd8556a642c6f69d8f61e21ce07a1693a10a9c2dac2040cdb45cead01"
+    },
+    {
+      "path": "LICENSES/THIRD_PARTY_NOTICES.md",
+      "bytes": 6035,
+      "sha256": "06d3e7636cfb680cfe0ac5c01a62dcd60175d0343fa2b86d24b3c30a06d08c83"
+    },
+    {
+      "path": "phone_app/advisory-loopback-v3.mjs",
+      "bytes": 11991,
+      "sha256": "70479eb7899e3db373313541957214ca0f9cadf553f98ce726d8d639afd4e022"
+    },
+    {
+      "path": "phone_app/android_rover/AndroidManifest.xml",
+      "bytes": 1293,
+      "sha256": "5d908e74752f0c4cbadf908e6812907fedebbd4ac9c8067c87ae6b04dc94f4cb"
+    },
+    {
+      "path": "phone_app/android_rover/build_apk.py",
+      "bytes": 5429,
+      "sha256": "4f8b466bc35c4709cdaa80eec73fb98e8f69d448cdee9c2f5350a7856558c83e"
+    },
+    {
+      "path": "phone_app/android_rover/README.md",
+      "bytes": 918,
+      "sha256": "44b7d9579f40a8f7a5af642a2553b1f6306e55930cbb7380bae2d6a741faf62c"
+    },
+    {
+      "path": "phone_app/android_rover/RoverActivity.java",
+      "bytes": 12521,
+      "sha256": "687cf53e88d6b2c4b332d47c9e53fc4b8d45c1d45a712b07907c8015e46cb026"
+    },
+    {
+      "path": "phone_app/android_rover/web/path-control.mjs",
+      "bytes": 3553,
+      "sha256": "7b4aa89989f5706b2a752139a7d840450ecc24fd072ccd8163e6972ef219f651"
+    },
+    {
+      "path": "phone_app/android_rover/web/path.html",
+      "bytes": 1180,
+      "sha256": "1fe18a68a36de51588933617dd7d2d26b6ff3d5b2b20607acc329f6d1bba9c8d"
+    },
+    {
+      "path": "phone_app/android_rover/web/roles.html",
+      "bytes": 688,
+      "sha256": "ca68e4f6953c6ebbc3278b154c6d80c88c195644ee9bd41a4250046715a3bbb9"
+    },
+    {
+      "path": "phone_app/android_rover/web/rover-main.mjs",
+      "bytes": 4722,
+      "sha256": "f0b8836d0e193f4a3fd13c44df5261a87f996dacb1629980fce20b0079ae48c8"
+    },
+    {
+      "path": "phone_app/android_rover/web/rover-mobile.css",
+      "bytes": 1049,
+      "sha256": "008b57afe2abca33f52fafc35a65fdec02b816ecca09590f3b096cb1c1867f99"
+    },
+    {
+      "path": "phone_app/android_rover/web/rover-path.mjs",
+      "bytes": 3303,
+      "sha256": "21762f94ee6aade875b5c77cd33cfc690c14106179389bd719d3f34d2ba21499"
+    },
+    {
+      "path": "phone_app/android_rover/web/rover-wifi.mjs",
+      "bytes": 1216,
+      "sha256": "df2761b8a55178330978719e3118ef3dd61f165d8a2d809aac6ba28ebc49a1bc"
+    },
+    {
+      "path": "phone_app/android_rover/web/row-guidance.mjs",
+      "bytes": 1848,
+      "sha256": "3ee6b535e460ba0d123275c28b85cc89dc95d1a707d907c8975c1667bd5ff548"
+    },
+    {
+      "path": "phone_app/app.js",
+      "bytes": 99500,
+      "sha256": "dd210350e8dbcb73783290df61ee32adeeeed438a9be27508c302f31757c426f"
+    },
+    {
+      "path": "phone_app/camera-session.mjs",
+      "bytes": 4263,
+      "sha256": "cd81d72fe0b7d0e64ea684036c324ce1b1260d373a22c5e903a299dc0daf7fd9"
+    },
+    {
+      "path": "phone_app/capture-demo-v3.mjs",
+      "bytes": 3213,
+      "sha256": "a3f4219ed3636c2294289b57d3507bc27e99bb89656aa5ad894a22ff71409d15"
+    },
+    {
+      "path": "phone_app/capture-workflow-v3.mjs",
+      "bytes": 22602,
+      "sha256": "b055be12637ba72b7e8c916159fda7a96bd35fb53837f017963f400d376b455d"
+    },
+    {
+      "path": "phone_app/capture-workflow.mjs",
+      "bytes": 8470,
+      "sha256": "180a68596454c8c494de6ad7324a867e27a6c527772701af2de500bfd26022c4"
+    },
+    {
+      "path": "phone_app/core.mjs",
+      "bytes": 18338,
+      "sha256": "131074d875ea241f3affbf17d9b80858da831c006b171ea7d25c26245f8c83dd"
+    },
+    {
+      "path": "phone_app/db.mjs",
+      "bytes": 40851,
+      "sha256": "d5d330bef02137681a2a24c1d7232970367aec6209059a531da79e59d2f53341"
+    },
+    {
+      "path": "phone_app/draft-workflow.mjs",
+      "bytes": 1382,
+      "sha256": "fd58b9dac562b7aaccafe794b85855c16bba8933e3de67eddeed17ce9d84a1a8"
+    },
+    {
+      "path": "phone_app/icons/greenguard-192.png",
+      "bytes": 1082,
+      "sha256": "f3224622fe265767f329d8f2ab1ca2f6589899a78cd71c1551e63d53f6f3f078"
+    },
+    {
+      "path": "phone_app/icons/greenguard-512.png",
+      "bytes": 4001,
+      "sha256": "27f7174e7451bd7cf698f77ea88dddc8742348e31ebef365837d943527c6a3d9"
+    },
+    {
+      "path": "phone_app/icons/greenguard.svg",
+      "bytes": 623,
+      "sha256": "e857097cdfa84f21b48811663d74b827a6762f42ef583a3c59c3893191280668"
+    },
+    {
+      "path": "phone_app/index.html",
+      "bytes": 42675,
+      "sha256": "511879daa009655fd98debc745a5a7c2388d7b41ca288660a2a1880c674e6b49"
+    },
+    {
+      "path": "phone_app/manifest.webmanifest",
+      "bytes": 720,
+      "sha256": "048c96c2797729a3ec09da4949f606384039f1ad5db66a9ba1b4b565240982fe"
+    },
+    {
+      "path": "phone_app/model-provider.mjs",
+      "bytes": 7408,
+      "sha256": "107ea049378642d10912a219a8814c58a59c66e62fd0d66bd7c801979cd3898a"
+    },
+    {
+      "path": "phone_app/models/metadata.json",
+      "bytes": 1402,
+      "sha256": "2263b4c437dc2574c4be27ae49331fc101a45015f4589da89a4fd12523b3f100"
+    },
+    {
+      "path": "phone_app/models/README.md",
+      "bytes": 961,
+      "sha256": "9dda984da4fa6d128c6d9c449e8396752ed940aca996b004b145481b8455c57d"
+    },
+    {
+      "path": "phone_app/phone-ble-capture-bridge-v3.mjs",
+      "bytes": 2352,
+      "sha256": "2fbf0c6f6786c7cb05e2d5265f4e40556d5b2d8460dcbc7ee0b545a5093fc4d4"
+    },
+    {
+      "path": "phone_app/photo-normalize.mjs",
+      "bytes": 2705,
+      "sha256": "292cdc984eace2d42db68e2c0c8cd6dccdbef686678762f0a7f8f42668f6b9bb"
+    },
+    {
+      "path": "phone_app/plant-count-ui.mjs",
+      "bytes": 11136,
+      "sha256": "fc2bb99c6054c9970502ca50673f6d79f1fbda31cd0b2b8188a774aa0c6da1bf"
+    },
+    {
+      "path": "phone_app/plant-count.mjs",
+      "bytes": 3376,
+      "sha256": "f83318b145630783518cbd13ee98ec8a8398d06b8273de01f79455fa288daccc"
+    },
+    {
+      "path": "phone_app/plant-model.mjs",
+      "bytes": 5228,
+      "sha256": "92410213683327e826d76cf7708a0b87b48ee4f253cdd60a1e29377bd188cf47"
+    },
+    {
+      "path": "phone_app/PLANT_COUNTING_MODEL_REVIEW.md",
+      "bytes": 7441,
+      "sha256": "472b1899e158de73bed4632bd673f520793296f5b31bc972b832d709e8c49855"
+    },
+    {
+      "path": "phone_app/protocol-v3.mjs",
+      "bytes": 18141,
+      "sha256": "8ceb0d00d6571a0fb0ff0c5b2263e5d2f7438bb27da8ee364b007bfd70c31531"
+    },
+    {
+      "path": "phone_app/protocol-v4.mjs",
+      "bytes": 21478,
+      "sha256": "ebf6fc93f8815dec9daa58fd7ae6ce502b791c82cc8bfda58b7fbb4176f7c7fa"
+    },
+    {
+      "path": "phone_app/protocol.mjs",
+      "bytes": 14603,
+      "sha256": "e7220bcb18cafc2c740398107d3b3f1fd7fde55863c24fe3cdcfea94d5541972"
+    },
+    {
+      "path": "phone_app/README.md",
+      "bytes": 24775,
+      "sha256": "6e41abdd644bfc7de13b4432eb9e37215300c87b0ae2a70a9a568906d9015e28"
+    },
+    {
+      "path": "phone_app/rover-control.mjs",
+      "bytes": 7190,
+      "sha256": "86c848557d5fa51f8cf56234f45a05871c35ff24b6543d954f2219ea74354059"
+    },
+    {
+      "path": "phone_app/service-adapter-v3.mjs",
+      "bytes": 5150,
+      "sha256": "122d539eb8338e9d1eacaafae8f7df048d112a736828e0bc155eb4ec70a4dec0"
+    },
+    {
+      "path": "phone_app/service-adapter-web-bluetooth-v3.mjs",
+      "bytes": 26293,
+      "sha256": "ce0c514fb1e60ec61b5bd6bc3870c520730c4aecdc95c460573127742b79a2ea"
+    },
+    {
+      "path": "phone_app/service-adapter.mjs",
+      "bytes": 3210,
+      "sha256": "31012311afe8cc52bd8a3b8d22ad1c2a3bd7a374bc6fae971eb7b137f9f39c67"
+    },
+    {
+      "path": "phone_app/speech.mjs",
+      "bytes": 6182,
+      "sha256": "815871c4e128514ef05bf5b74c9613e039d0af8dcdeefd2d18dad0c8b7a31e39"
+    },
+    {
+      "path": "phone_app/strings.mjs",
+      "bytes": 103174,
+      "sha256": "2ccd01a8ed840bce9ceb3fe1058653ebe91ee97a9417ba1ee00c4505f69af67a"
+    },
+    {
+      "path": "phone_app/styles.css",
+      "bytes": 47631,
+      "sha256": "43b78b6af5c7b5a4b303d4fe1c908474e4ba0d53d34906ea9c604455ecd2cd2c"
+    },
+    {
+      "path": "phone_app/sw.js",
+      "bytes": 2672,
+      "sha256": "3b4cbacc9bfc6292624337518d51654ac218b49473377b8c050e58b90354730d"
+    },
+    {
+      "path": "phone_app/tests/browser-tests.html",
+      "bytes": 713,
+      "sha256": "5935d6ab758b6c64c92c493757873980fd8f0500277bafc3f179754a37b4a35c"
+    },
+    {
+      "path": "phone_app/tests/browser-tests.mjs",
+      "bytes": 32840,
+      "sha256": "ec13236219cd6c74cee5b104972ebd7a25f133251119d1a6b42f7fd62a34a910"
+    },
+    {
+      "path": "phone_app/tests/camera-session.test.mjs",
+      "bytes": 6289,
+      "sha256": "d835e80bb8b17560581dc9e3ec983f5bffeb49c6210d3041bcf6b79c95ad7157"
+    },
+    {
+      "path": "phone_app/tests/capture-fakes.mjs",
+      "bytes": 4551,
+      "sha256": "f9535efa40d52a49237d36903a6e66b1adc25488f3a1b54fd70cdfab9dfbd94b"
+    },
+    {
+      "path": "phone_app/tests/capture-workflow-v3.test.mjs",
+      "bytes": 37209,
+      "sha256": "a7692ca6a6a9c0003dc29a65a9d15889f2c6db9a0d88ab9e8378e87934f8cf33"
+    },
+    {
+      "path": "phone_app/tests/capture-workflow.test.mjs",
+      "bytes": 7896,
+      "sha256": "fb2c30ab36388061331b2410e3252358919ab3189d47dc5b7fba8b504ba226af"
+    },
+    {
+      "path": "phone_app/tests/core.test.mjs",
+      "bytes": 15517,
+      "sha256": "3db82e6e5ae7ce86ff5ac3b95a428e847befa85e62dbd4fa7d1cf8fe9f51633d"
+    },
+    {
+      "path": "phone_app/tests/draft-workflow.test.mjs",
+      "bytes": 2420,
+      "sha256": "05120a5134be3de62407fae6b17dc553677d62f968b291ed21275d7983fbfb4c"
+    },
+    {
+      "path": "phone_app/tests/markup.test.mjs",
+      "bytes": 8932,
+      "sha256": "00a2f08d038d205bf3d38fca5e7b2ea2407a70b12691bea888f031430d5c2e61"
+    },
+    {
+      "path": "phone_app/tests/model-provider.test.mjs",
+      "bytes": 2021,
+      "sha256": "911ea6a5a3f4058421d88fe9494b971cf2190aabc242977ed3ca6fa015e752d2"
+    },
+    {
+      "path": "phone_app/tests/plant-count-ui.test.mjs",
+      "bytes": 4293,
+      "sha256": "d0d576b7e99c9fb16842d44cecf37f146275bc00b736d0532d5aa821f99fbe5d"
+    },
+    {
+      "path": "phone_app/tests/plant-count.test.mjs",
+      "bytes": 1768,
+      "sha256": "cc3c268bbe0f5021aea011a2a171a50270cfb6853307c5f1dd65935ca850f28f"
+    },
+    {
+      "path": "phone_app/tests/protocol-v3.test.mjs",
+      "bytes": 1542,
+      "sha256": "1615359949088fca15ca57ba44eb5ce44b786417d7e95e969af336e97fe2972f"
+    },
+    {
+      "path": "phone_app/tests/protocol-v4.test.mjs",
+      "bytes": 2230,
+      "sha256": "a2d46bdaa5c07de97ecf383c1a0d9e272e7a803dbf63e80de95d49c7a75fc489"
+    },
+    {
+      "path": "phone_app/tests/protocol.test.mjs",
+      "bytes": 1319,
+      "sha256": "582bfb53e71e21fc23972811efacb41ed2363bcac7efe97af1f8f50e3eb3a3a2"
+    },
+    {
+      "path": "phone_app/tests/pwa-contracts.test.mjs",
+      "bytes": 10249,
+      "sha256": "aa88a127d0e22a4ccf370a61d6e5106d3dcd126d1e87394721d4efa9888a1320"
+    },
+    {
+      "path": "phone_app/tests/service-adapter.test.mjs",
+      "bytes": 2300,
+      "sha256": "5917db22bf6146edc399a72d30b6c91117eaa61448535dd9c659cca48bf17263"
+    },
+    {
+      "path": "phone_app/tests/speech.test.mjs",
+      "bytes": 5004,
+      "sha256": "08562bacb78d4c34ac6b0a193658a79445ef39221199c90ffabc04e986c01965"
+    },
+    {
+      "path": "phone_app/tests/strings.test.mjs",
+      "bytes": 2984,
+      "sha256": "818533549754ad2fe69bef2761a8b3dc460c7651964799236cfaae1eb512e802"
+    },
+    {
+      "path": "phone_app/tests/web-bluetooth-v3.test.mjs",
+      "bytes": 20389,
+      "sha256": "815df971e725244a0b8a5f802e2d3885557a2358f6d07c5d7a67833cce083435"
+    },
+    {
+      "path": "phone_app/tools/generate-icons.mjs",
+      "bytes": 2730,
+      "sha256": "d7f9609a49b263260874390ed3c4d327915fccf75e7e28b60a6463abf6b32bb4"
+    },
+    {
+      "path": "phone_app/vendor/onnxruntime-web/LICENSE",
+      "bytes": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+    },
+    {
+      "path": "phone_app/vendor/onnxruntime-web/NOTICE.md",
+      "bytes": 325,
+      "sha256": "9d1f9f8aa700cc6d97c12a1a1fe39909c534b7b1d6c96c9b635cfcdb7d637f13"
+    },
+    {
+      "path": "phone_app/vendor/onnxruntime-web/ort-wasm-simd-threaded.mjs",
+      "bytes": 24738,
+      "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+    },
+    {
+      "path": "phone_app/vendor/onnxruntime-web/ort-wasm-simd-threaded.wasm",
+      "bytes": 14848852,
+      "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+    },
+    {
+      "path": "phone_app/vendor/onnxruntime-web/ort.min.mjs",
+      "bytes": 371734,
+      "sha256": "52a134dde25935f0b3d31aae963f5b858583cd356c5ba05a0c50cc62eb786d72"
+    },
+    {
+      "path": "protocol/fixtures/v2.json",
+      "bytes": 3772,
+      "sha256": "89ef33bca8ff205e4e85222d2097e4484334df1eed899d05fb9a1b819fbce85c"
+    },
+    {
+      "path": "protocol/fixtures/v3.json",
+      "bytes": 13682,
+      "sha256": "49bddcb3a10910364151bd9e8e3600eea03a811be681ad47dada257394581c97"
+    },
+    {
+      "path": "protocol/fixtures/v4.json",
+      "bytes": 17814,
+      "sha256": "c4a750dca52a1e8944c9bc74e9ee0f190fa92f22bd97c7f917d10c506d70028c"
+    },
+    {
+      "path": "protocol/PROTOCOL_V2.md",
+      "bytes": 3191,
+      "sha256": "22c067cacbc643facd05fb0e482bc47735a63b3a26019f63513035e8d3fb18a8"
+    },
+    {
+      "path": "protocol/PROTOCOL_V3.md",
+      "bytes": 7294,
+      "sha256": "141fda6bb4717cad8d76ac24b6f7b47f695035b79a8ad39093f7d00045f9f6f7"
+    },
+    {
+      "path": "protocol/PROTOCOL_V4.md",
+      "bytes": 6767,
+      "sha256": "7c1c7c16338662592f804cf1de5fc9a05fac1a54c07eae37c9a30cf0eab3f804"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2259,
+      "sha256": "300f63a06037afd897665c42f6b021982b45a804f7352449751f10bf3aa9bd4c"
+    },
+    {
+      "path": "requirements-test.txt",
+      "bytes": 101,
+      "sha256": "d5c8fa7a5c3df3d426d2b6b871a40e0c5bfa0a07fdaed9ed8368689ce73be322"
+    },
+    {
+      "path": "software/greenguard_classifier.py",
+      "bytes": 6817,
+      "sha256": "a2609401f82589f0ed3b78eaf68bfc5cffb88e1e89eab4442b5390f66a4fdda5"
+    },
+    {
+      "path": "software/inspection_store.py",
+      "bytes": 20843,
+      "sha256": "0a76fdb59f70f322db989c064c7f6cc48a6e091fee53c9ffb2d914dc0b92a873"
+    },
+    {
+      "path": "software/inspection_workflow.py",
+      "bytes": 6482,
+      "sha256": "220c0a5a7c672b9df1a8ab24694389b047fba0b8c160913c3c3178fd3cc5d5f3"
+    },
+    {
+      "path": "software/MODEL_CARD.md",
+      "bytes": 3465,
+      "sha256": "45c1a3585a69b9cd19a7414a7f0dadf710beb184a691213f5b37bf61931f301f"
+    },
+    {
+      "path": "software/README.md",
+      "bytes": 5175,
+      "sha256": "f6eb4559845ca7b266f814ebccc1941a6aec0d3c54691ced6b6d3444506e3264"
+    },
+    {
+      "path": "software/requirements-vision.txt",
+      "bytes": 120,
+      "sha256": "c7b7d3622aed0bb32a10a32c11a57acd6cdbe0f8ffba9e3eb0113cf49132c462"
+    },
+    {
+      "path": "software/requirements.txt",
+      "bytes": 15,
+      "sha256": "1954ca940740c612a12e7abf0a307b7394715964d66dc8037d503fdd5c1b6424"
+    },
+    {
+      "path": "software/tests/test_greenguard_classifier.py",
+      "bytes": 3594,
+      "sha256": "aa8e13aa4c0723af653f254b5b8df34b26dd07759fd3b048f72717ab06ed0a8b"
+    },
+    {
+      "path": "software/tests/test_inspection_store.py",
+      "bytes": 11368,
+      "sha256": "7f97736398b38c54c709aa444185173859f49ecb563cd542186df6b2a3d8570d"
+    },
+    {
+      "path": "software/tests/test_model_path_config.py",
+      "bytes": 799,
+      "sha256": "5754f8c6f36415222537dc73b616b0e50f6a22c62b46dbfd5282ebf8f5ba075b"
+    },
+    {
+      "path": "software/vision.py",
+      "bytes": 59407,
+      "sha256": "ce753a00b9f22338113a5c4d2299ae33a85ca115c463e63a791354e10cd52ddc"
+    }
+  ]
+}

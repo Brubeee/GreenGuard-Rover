@@ -1,0 +1,105 @@
+{
+  "scope": "Generic CuraEngine, test-only G-code, no physical printer, adhesion or Neptune-specific profile; support enabled, no brim.",
+  "files": [
+    {
+      "file": "Front_Rocker_With_Metal_Bracket_Platforms.stl",
+      "sha256": "036260cc3ac80ae9417e387c8adf1a319bdb3298e818c6bf7eb4177d2b2e3a0d",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 155,
+      "extrusion_moves": 113442,
+      "gcode_bytes": 6135551,
+      "errors": []
+    },
+    {
+      "file": "Main_Chassis_Front_With_Key_Sockets.stl",
+      "sha256": "04d9e906477605d81c28cd58e4ed39f22885d3ff7f0df2698145a76e15d2aae9",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 535,
+      "extrusion_moves": 995992,
+      "gcode_bytes": 38712624,
+      "errors": []
+    },
+    {
+      "file": "Main_Chassis_Rear_With_Alignment_Keys.stl",
+      "sha256": "ae3800e1445c752b8f938390202d79dc229537c0c63db6a74dac80de467ecbfc",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 530,
+      "extrusion_moves": 443413,
+      "gcode_bytes": 18000499,
+      "errors": []
+    },
+    {
+      "file": "Mast_Removable_Clamp_Jaw.stl",
+      "sha256": "acf38e1d716ade3f76f76f3570de946b331b4646c3b7fc379005266f370893b1",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 220,
+      "extrusion_moves": 50109,
+      "gcode_bytes": 2390517,
+      "errors": []
+    },
+    {
+      "file": "Printed_Mast_Lower_16mm.stl",
+      "sha256": "87c27710b3c1b0a27d9e41bfd966d9b89596c76181543f52c71b1c4a69e84f71",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 80,
+      "extrusion_moves": 31947,
+      "gcode_bytes": 1553968,
+      "errors": []
+    },
+    {
+      "file": "Printed_Mast_Upper_And_Phone_Carrier.stl",
+      "sha256": "7c39f412d614abbbe908446603c318b93f1043b41f872bf694a3537b8e3231c0",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 131,
+      "extrusion_moves": 58166,
+      "gcode_bytes": 2498614,
+      "errors": []
+    },
+    {
+      "file": "Printed_Phone_Adjustable_Jaw.stl",
+      "sha256": "d75ebf3d00ae5d11824633d1c8f1b43911192dd39254d95a21b4a8038107d644",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 25,
+      "extrusion_moves": 3769,
+      "gcode_bytes": 189373,
+      "errors": []
+    },
+    {
+      "file": "Sculpted_Cover_Front.stl",
+      "sha256": "06294241d77bcf8e0b4c817e5d0b79500e771d6c3b5bffeff05e7bd10e838a77",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 40,
+      "extrusion_moves": 40580,
+      "gcode_bytes": 1992348,
+      "errors": []
+    },
+    {
+      "file": "Sculpted_Cover_Rear.stl",
+      "sha256": "629006bee0673440bdf2e3cf52b72648e407a6ffdda983e312adc2f83cd70cb4",
+      "placement": "225test",
+      "passed": true,
+      "returncode": 0,
+      "layers": 40,
+      "extrusion_moves": 51930,
+      "gcode_bytes": 2418941,
+      "errors": []
+    }
+  ],
+  "all_sliced": true
+}

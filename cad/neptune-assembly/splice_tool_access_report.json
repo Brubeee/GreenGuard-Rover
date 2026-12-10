@@ -1,0 +1,53 @@
+{
+  "scope": "5mm straight tool shaft upward, cover removed, nominal simplified objects. No handles or hands modeled.",
+  "hits": [
+    {
+      "x": -95,
+      "y": -57,
+      "obstruction": "REF_Buck_50x20_ASSUMED",
+      "volume": 31.416
+    },
+    {
+      "x": -95,
+      "y": 57,
+      "obstruction": "REF_BMS_59x20_USER",
+      "volume": 31.416
+    },
+    {
+      "x": -78,
+      "y": -57,
+      "obstruction": "REF_Buck_50x20_ASSUMED",
+      "volume": 1.635
+    },
+    {
+      "x": -78,
+      "y": 57,
+      "obstruction": "REF_BMS_59x20_USER",
+      "volume": 29.781
+    },
+    {
+      "x": -52,
+      "y": -57,
+      "obstruction": "REF_Fuse_Holder_29x20x20_ASSUMED",
+      "volume": 392.699
+    },
+    {
+      "x": -52,
+      "y": 57,
+      "obstruction": "REF_NodeMCU_50x25_ASSUMED",
+      "volume": 31.416
+    },
+    {
+      "x": -35,
+      "y": -57,
+      "obstruction": "REF_Fuse_Holder_29x20x20_ASSUMED",
+      "volume": 99.084
+    },
+    {
+      "x": -35,
+      "y": 57,
+      "obstruction": "REF_NodeMCU_50x25_ASSUMED",
+      "volume": 31.416
+    }
+  ]
+}

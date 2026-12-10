@@ -1,0 +1,95 @@
+{
+  "scope": "Coordinates in generic test gcode only; not a Neptune profile or complete printability check.",
+  "files": [
+    {
+      "file": "TEST_ONLY_Front_Rocker_With_Metal_Bracket_Platforms_225test.gcode",
+      "xy_motion_bounds": [
+        5.3,
+        219.7,
+        5.3,
+        219.7
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Main_Chassis_Front_With_Key_Sockets_225test.gcode",
+      "xy_motion_bounds": [
+        3.0,
+        220.2,
+        27.3,
+        197.7
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Main_Chassis_Rear_With_Alignment_Keys_225test.gcode",
+      "xy_motion_bounds": [
+        5.51,
+        218.28,
+        6.71,
+        218.28
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Mast_Removable_Clamp_Jaw_225test.gcode",
+      "xy_motion_bounds": [
+        102.95,
+        122.05,
+        92.7,
+        132.3
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Printed_Mast_Lower_16mm_225test.gcode",
+      "xy_motion_bounds": [
+        11.7,
+        213.3,
+        104.7,
+        120.3
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Printed_Mast_Upper_And_Phone_Carrier_225test.gcode",
+      "xy_motion_bounds": [
+        6.7,
+        218.3,
+        97.7,
+        127.3
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Printed_Phone_Adjustable_Jaw_225test.gcode",
+      "xy_motion_bounds": [
+        103.7,
+        121.3,
+        98.7,
+        127.15
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Sculpted_Cover_Front_225test.gcode",
+      "xy_motion_bounds": [
+        39.2,
+        185.84,
+        31.7,
+        193.3
+      ],
+      "within_0_225": true
+    },
+    {
+      "file": "TEST_ONLY_Sculpted_Cover_Rear_225test.gcode",
+      "xy_motion_bounds": [
+        39.16,
+        185.8,
+        31.7,
+        193.3
+      ],
+      "within_0_225": true
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "protocol_version": 2,
+  "valid": [
+    {
+      "name": "row guidance",
+      "message": {
+        "v": 2,
+        "type": "row_hint",
+        "source": "uno_q",
+        "session": "replay-q",
+        "seq": 1,
+        "sent_uptime_ms": 10,
+        "payload": { "frame_id": 1, "row_found": true, "confidence": 0.9, "error_norm": -0.1 }
+      }
+    },
+    {
+      "name": "capture request source claim",
+      "message": {
+        "v": 2,
+        "type": "capture_request",
+        "source": "esp32",
+        "session": "replay-mcu",
+        "seq": 2,
+        "sent_uptime_ms": 20,
+        "payload": { "request_id": "capture-2", "distance_m": 0.3, "alley_index": 1 }
+      }
+    },
+    {
+      "name": "saved photo acknowledgement",
+      "message": {
+        "v": 2,
+        "type": "capture_result",
+        "source": "phone",
+        "session": "replay-phone",
+        "seq": 1,
+        "sent_uptime_ms": 30,
+        "payload": { "request_id": "capture-2", "status": "captured", "photo_id": "photo-2" }
+      }
+    },
+    {
+      "name": "failed capture acknowledgement",
+      "message": {
+        "v": 2,
+        "type": "capture_result",
+        "source": "phone",
+        "session": "replay-phone",
+        "seq": 2,
+        "sent_uptime_ms": 40,
+        "payload": { "request_id": "capture-3", "status": "failed", "error_code": "cancelled" }
+      }
+    },
+    {
+      "name": "unavailable phone analysis",
+      "message": {
+        "v": 2,
+        "type": "image_analysis",
+        "source": "phone",
+        "session": "replay-phone",
+        "seq": 3,
+        "sent_uptime_ms": 50,
+        "payload": { "request_id": "capture-2", "status": "unavailable", "suggestions": [] }
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "v2 cannot gain an unversioned simulation field",
+      "message": {
+        "v": 2,
+        "type": "heartbeat",
+        "source": "uno_q",
+        "session": "replay-q",
+        "seq": 1,
+        "sent_uptime_ms": 10,
+        "payload": {},
+        "simulation": true
+      }
+    },
+    {
+      "name": "unsupported protocol version",
+      "message": {
+        "v": 3,
+        "type": "heartbeat",
+        "source": "uno_q",
+        "session": "replay-q",
+        "seq": 1,
+        "sent_uptime_ms": 10,
+        "payload": {}
+      }
+    },
+    {
+      "name": "successful capture must identify a saved photo",
+      "message": {
+        "v": 2,
+        "type": "capture_result",
+        "source": "phone",
+        "session": "replay-phone",
+        "seq": 1,
+        "sent_uptime_ms": 30,
+        "payload": { "request_id": "capture-2", "status": "captured" }
+      }
+    },
+    {
+      "name": "whole-image suggestions cannot contain boxes",
+      "message": {
+        "v": 2,
+        "type": "image_analysis",
+        "source": "phone",
+        "session": "replay-phone",
+        "seq": 3,
+        "sent_uptime_ms": 50,
+        "payload": {
+          "request_id": "capture-2",
+          "status": "suggestion",
+          "suggestions": [{ "label": "maize_class", "score": 0.8, "bbox": [0, 0, 1, 1] }]
+        }
+      }
+    },
+    {
+      "name": "row guidance confidence is bounded",
+      "message": {
+        "v": 2,
+        "type": "row_hint",
+        "source": "uno_q",
+        "session": "replay-q",
+        "seq": 1,
+        "sent_uptime_ms": 10,
+        "payload": { "frame_id": 1, "row_found": true, "confidence": 1.1, "error_norm": 0 }
+      }
+    },
+    {
+      "name": "failed capture cannot claim saved photo bytes",
+      "message": {
+        "v": 2,
+        "type": "capture_result",
+        "source": "phone",
+        "session": "replay-phone",
+        "seq": 2,
+        "sent_uptime_ms": 40,
+        "payload": { "request_id": "capture-3", "status": "failed", "photo_id": "photo-3" }
+      }
+    }
+  ]
+}

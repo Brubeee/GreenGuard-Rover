@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="360" viewBox="0 0 950 360">
+<rect width="950" height="360" fill="#fafafa"/><style>text{font:20px Arial;fill:#172620}.small{font:16px Arial;fill:#283d31}.line{stroke:#173b2a;stroke-width:2}.hole{fill:white;stroke:#173b2a;stroke-width:2}</style>
+<text x="25" y="35">Steel splice strip — make 2 identical pieces</text>
+<rect x="75" y="105" width="800" height="160" fill="#d1dae0" stroke="#173b2a" stroke-width="2"/>
+<circle class="hole" cx="175" cy="185" r="17"/><circle class="hole" cx="345" cy="185" r="17"/><circle class="hole" cx="605" cy="185" r="17"/><circle class="hole" cx="775" cy="185" r="17"/>
+<line x1="475" y1="90" x2="475" y2="280" stroke="#d45b40" stroke-width="2" stroke-dasharray="7 5"/><text class="small" x="488" y="100">chassis seam</text>
+<text class="small" x="70" y="300">80 × 16 × 3 mm steel; hole diameter 3.4 mm; holes centred 8 mm from either long edge.</text>
+<text class="small" x="70" y="330">Hole centres from left end: 10, 27, 53 and 70 mm. Drawing schematic; dimensions control.</text>
+</svg>

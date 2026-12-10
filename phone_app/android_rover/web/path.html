@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Path camera · GreenGuard</title><link rel="stylesheet" href="./rover-mobile.css">
+</head>
+<body><main>
+  <a href="./roles.html">Choose phone role</a>
+  <h1>Path camera</h1>
+  <p>Point the rear camera down the gap between the crop rows. Keep this screen open while the rover is moving.</p>
+  <video id="preview" autoplay muted playsinline></video>
+  <div class="actions"><button id="start-camera">Start camera</button><button id="stop-camera" class="secondary" disabled>Stop camera</button></div>
+  <p id="camera-status" role="status">Camera stopped.</p>
+  <dl><dt>Steering</dt><dd id="steering">—</dd><dt>Confidence</dt><dd id="confidence">—</dd></dl>
+  <section id="path-controls" hidden>
+    <div class="actions"><button id="drive-start" disabled>Start rover</button><button id="drive-stop" class="secondary" disabled>Stop rover</button></div>
+    <p id="drive-status" role="status">Start the camera to check whether the rover is ready.</p>
+  </section>
+</main><script type="module" src="./rover-path.mjs"></script></body>
+</html>

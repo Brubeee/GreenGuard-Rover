@@ -1,0 +1,326 @@
+{
+  "protocol_version": 3,
+  "valid": [
+    {
+      "name": "idempotent session start command",
+      "message": {
+        "v": 3,
+        "type": "inspection_command",
+        "source": "phone",
+        "session": "phone-boot-1",
+        "seq": 1,
+        "sent_uptime_ms": 10,
+        "payload": { "command_id": "cmd-start-1", "inspection_session_id": "inspect-1", "command": "start" }
+      }
+    },
+    {
+      "name": "authoritative device status stays disabled",
+      "message": {
+        "v": 3,
+        "type": "device_status",
+        "source": "esp32",
+        "session": "rover-boot-1",
+        "seq": 1,
+        "sent_uptime_ms": 20,
+        "payload": {
+          "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1",
+          "last_command_id": "cmd-start-1", "last_command_result": "accepted", "last_command_error": null,
+          "session_state": "active", "motion_state": "unverified", "status_seq": 1,
+          "stationary_evidence_id": null, "stationary_sampled_at_uptime_ms": null,
+          "vision_device_id": "uno-1", "vision_boot_id": "uno-boot-1",
+          "motion_permission": false, "outputs_enabled": false
+        }
+      }
+    },
+    {
+      "name": "row hint is scoped to UNO boot and inspection session",
+      "message": {
+        "v": 3,
+        "type": "row_hint",
+        "source": "uno_q",
+        "session": "uno-boot-1",
+        "seq": 1,
+        "sent_uptime_ms": 21,
+        "payload": {
+          "device_id": "uno-1", "boot_id": "uno-boot-1", "inspection_session_id": "inspect-1",
+          "frame_id": 4, "row_found": true, "confidence": 0.8, "error_norm": -0.1
+        }
+      }
+    },
+    {
+      "name": "row unavailable stays explicit",
+      "message": {
+        "v": 3,
+        "type": "row_unavailable",
+        "source": "uno_q",
+        "session": "uno-boot-1",
+        "seq": 2,
+        "sent_uptime_ms": 22,
+        "payload": {
+          "device_id": "uno-1", "boot_id": "uno-boot-1", "inspection_session_id": "inspect-1",
+          "frame_id": 5, "reason": "frame_unavailable"
+        }
+      }
+    },
+    {
+      "name": "capture offer references settled device status",
+      "message": {
+        "v": 3,
+        "type": "capture_offer",
+        "source": "esp32",
+        "session": "rover-boot-1",
+        "seq": 8,
+        "sent_uptime_ms": 80,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status_seq": 7, "stationary_evidence_id": "settle-7"
+        }
+      }
+    },
+    {
+      "name": "typed source coordinator offer uses the existing v3 capture_offer schema",
+      "message": {
+        "v": 3,
+        "type": "capture_offer",
+        "source": "esp32",
+        "session": "boot-1",
+        "seq": 2,
+        "sent_uptime_ms": 14,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "boot-1", "inspection_session_id": "inspection-1", "request_id": "request-1" },
+          "status_seq": 1,
+          "stationary_evidence_id": "quiet-17"
+        }
+      }
+    },
+    {
+      "name": "fresh settled status keeps motion and outputs disabled for source guard tests",
+      "message": {
+        "v": 3,
+        "type": "device_status",
+        "source": "esp32",
+        "session": "boot-1",
+        "seq": 1,
+        "sent_uptime_ms": 13,
+        "payload": {
+          "device_id": "rover-1", "boot_id": "boot-1", "inspection_session_id": "inspection-1",
+          "last_command_id": null, "last_command_result": null, "last_command_error": null,
+          "session_state": "active", "motion_state": "stopped_settled", "status_seq": 1,
+          "stationary_evidence_id": "quiet-17", "stationary_sampled_at_uptime_ms": 12,
+          "vision_device_id": null, "vision_boot_id": null,
+          "motion_permission": false, "outputs_enabled": false
+        }
+      }
+    },
+    {
+      "name": "saved capture result references rechecked status",
+      "message": {
+        "v": 3,
+        "type": "capture_result",
+        "source": "phone",
+        "session": "phone-boot-1",
+        "seq": 2,
+        "sent_uptime_ms": 90,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status": "captured", "photo_id": "photo-8", "stationary_status_seq": 8
+        }
+      }
+    },
+    {
+      "name": "failed capture result carries only its short error code",
+      "message": {
+        "v": 3,
+        "type": "capture_result",
+        "source": "phone",
+        "session": "phone-boot-1",
+        "seq": 3,
+        "sent_uptime_ms": 91,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-9" },
+          "status": "failed", "error_code": "camera_error"
+        }
+      }
+    },
+    {
+      "name": "rover acceptance receipt names the sent phone message",
+      "message": {
+        "v": 3,
+        "type": "capture_receipt",
+        "source": "esp32",
+        "session": "rover-boot-1",
+        "seq": 9,
+        "sent_uptime_ms": 100,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "phone_result_session": "phone-boot-1", "phone_result_seq": 2, "status": "accepted"
+        }
+      }
+    },
+    {
+      "name": "unavailable model result has no suggestions",
+      "message": {
+        "v": 3,
+        "type": "image_analysis",
+        "source": "phone",
+        "session": "phone-boot-1",
+        "seq": 3,
+        "sent_uptime_ms": 110,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status": "unavailable", "suggestions": []
+        }
+      }
+    }
+  ],
+  "raw_valid": [
+    {
+      "name": "integral decimal JSON numbers agree across runtimes",
+      "line": "{\"v\":3.0,\"type\":\"inspection_command\",\"source\":\"phone\",\"session\":\"phone-boot-1\",\"seq\":1.0,\"sent_uptime_ms\":10.0,\"payload\":{\"command_id\":\"cmd-start-1\",\"inspection_session_id\":\"inspect-1\",\"command\":\"start\"}}"
+    },
+    {
+      "name": "maximum unsigned wire integers remain exact across runtimes",
+      "line": "{\"v\":3,\"type\":\"inspection_command\",\"source\":\"phone\",\"session\":\"phone-boot-1\",\"seq\":4294967295,\"sent_uptime_ms\":18446744073709551615,\"payload\":{\"command_id\":\"cmd-start-1\",\"inspection_session_id\":\"inspect-1\",\"command\":\"start\"}}"
+    }
+  ],
+  "raw_invalid": [
+    {
+      "name": "unsafe integral decimal JSON number is rejected across runtimes",
+      "line": "{\"v\":3,\"type\":\"inspection_command\",\"source\":\"phone\",\"session\":\"phone-boot-1\",\"seq\":1,\"sent_uptime_ms\":9007199254740992.0,\"payload\":{\"command_id\":\"cmd-start-1\",\"inspection_session_id\":\"inspect-1\",\"command\":\"start\"}}"
+    },
+    {
+      "name": "unsigned timestamp above 64-bit maximum is rejected across runtimes",
+      "line": "{\"v\":3,\"type\":\"inspection_command\",\"source\":\"phone\",\"session\":\"phone-boot-1\",\"seq\":1,\"sent_uptime_ms\":18446744073709551616,\"payload\":{\"command_id\":\"cmd-start-1\",\"inspection_session_id\":\"inspect-1\",\"command\":\"start\"}}"
+    }
+  ],
+  "invalid": [
+    {
+      "name": "v2 remains a separate contract",
+      "message": { "v": 2, "type": "heartbeat", "source": "uno_q", "session": "uno-boot-1", "seq": 1, "sent_uptime_ms": 1, "payload": {} }
+    },
+    {
+      "name": "status cannot grant motor permission",
+      "message": {
+        "v": 3, "type": "device_status", "source": "esp32", "session": "rover-boot-1", "seq": 1, "sent_uptime_ms": 20,
+        "payload": {
+          "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1",
+          "last_command_id": "cmd-start-1", "last_command_result": "accepted", "last_command_error": null,
+          "session_state": "active", "motion_state": "unverified", "status_seq": 1,
+          "stationary_evidence_id": null, "stationary_sampled_at_uptime_ms": null,
+          "vision_device_id": null, "vision_boot_id": null, "motion_permission": true, "outputs_enabled": false
+        }
+      }
+    },
+    {
+      "name": "row boot identity must match envelope session",
+      "message": {
+        "v": 3, "type": "row_hint", "source": "uno_q", "session": "uno-boot-old", "seq": 1, "sent_uptime_ms": 21,
+        "payload": {
+          "device_id": "uno-1", "boot_id": "uno-boot-1", "inspection_session_id": "inspect-1",
+          "frame_id": 4, "row_found": true, "confidence": 0.8, "error_norm": -0.1
+        }
+      }
+    },
+    {
+      "name": "settled status requires an evidence token",
+      "message": {
+        "v": 3, "type": "device_status", "source": "esp32", "session": "rover-boot-1", "seq": 1, "sent_uptime_ms": 20,
+        "payload": {
+          "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1",
+          "last_command_id": null, "last_command_result": null, "last_command_error": null,
+          "session_state": "active", "motion_state": "stopped_settled", "status_seq": 1,
+          "stationary_evidence_id": null, "stationary_sampled_at_uptime_ms": null,
+          "vision_device_id": null, "vision_boot_id": null, "motion_permission": false, "outputs_enabled": false
+        }
+      }
+    },
+    {
+      "name": "successful capture needs saved photo and recheck sequence",
+      "message": {
+        "v": 3, "type": "capture_result", "source": "phone", "session": "phone-boot-1", "seq": 2, "sent_uptime_ms": 90,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status": "captured", "photo_id": "photo-8"
+        }
+      }
+    },
+    {
+      "name": "capture offer session must match the originating rover boot",
+      "message": {
+        "v": 3, "type": "capture_offer", "source": "esp32", "session": "rover-boot-old", "seq": 8, "sent_uptime_ms": 80,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status_seq": 7, "stationary_evidence_id": "settle-7"
+        }
+      }
+    },
+    {
+      "name": "capture offer requires ESP32 source",
+      "message": {
+        "v": 3, "type": "capture_offer", "source": "phone", "session": "rover-boot-1", "seq": 8, "sent_uptime_ms": 80,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status_seq": 7, "stationary_evidence_id": "settle-7"
+        }
+      }
+    },
+    {
+      "name": "receipt must be bound to the originating rover boot",
+      "message": {
+        "v": 3, "type": "capture_receipt", "source": "esp32", "session": "rover-boot-old", "seq": 9, "sent_uptime_ms": 100,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "phone_result_session": "phone-boot-1", "phone_result_seq": 2, "status": "accepted"
+        }
+      }
+    },
+    {
+      "name": "unavailable model cannot claim suggestions",
+      "message": {
+        "v": 3, "type": "image_analysis", "source": "phone", "session": "phone-boot-1", "seq": 3, "sent_uptime_ms": 110,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status": "unavailable", "suggestions": [{ "label": "unverified", "score": 0.5 }]
+        }
+      }
+    },
+    {
+      "name": "v3 envelope cannot carry unknown motion fields",
+      "message": {
+        "v": 3, "type": "inspection_command", "source": "phone", "session": "phone-boot-1", "seq": 1, "sent_uptime_ms": 10,
+        "payload": { "command_id": "cmd-start-1", "inspection_session_id": "inspect-1", "command": "start", "motor_speed": 0.1 }
+      }
+    },
+    {
+      "name": "non-string message type is rejected cleanly",
+      "message": {
+        "v": 3, "type": [], "source": "phone", "session": "phone-boot-1", "seq": 1, "sent_uptime_ms": 10,
+        "payload": { "command_id": "cmd-start-1", "inspection_session_id": "inspect-1", "command": "start" }
+      }
+    },
+    {
+      "name": "non-string source is rejected cleanly",
+      "message": {
+        "v": 3, "type": "inspection_command", "source": {}, "session": "phone-boot-1", "seq": 1, "sent_uptime_ms": 10,
+        "payload": { "command_id": "cmd-start-1", "inspection_session_id": "inspect-1", "command": "start" }
+      }
+    },
+    {
+      "name": "non-string command is rejected cleanly",
+      "message": {
+        "v": 3, "type": "inspection_command", "source": "phone", "session": "phone-boot-1", "seq": 1, "sent_uptime_ms": 10,
+        "payload": { "command_id": "cmd-start-1", "inspection_session_id": "inspect-1", "command": [] }
+      }
+    },
+    {
+      "name": "non-ASCII suggestion labels are rejected for cross-runtime parity",
+      "message": {
+        "v": 3, "type": "image_analysis", "source": "phone", "session": "phone-boot-1", "seq": 3, "sent_uptime_ms": 110,
+        "payload": {
+          "origin": { "device_id": "rover-1", "boot_id": "rover-boot-1", "inspection_session_id": "inspect-1", "request_id": "req-8" },
+          "status": "suggestion", "suggestions": [{ "label": "maize​", "score": 0.5 }]
+        }
+      }
+    }
+  ]
+}

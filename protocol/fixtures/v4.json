@@ -1,0 +1,238 @@
+{
+  "protocol_version": 4,
+  "max_line_bytes": 4096,
+  "valid": [
+    {
+      "name": "phone capability declaration",
+      "message": {"v":4,"type":"capabilities","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":10,"expires_in_ms":2500,"payload":{"features":["capture_handshake","advisory_analysis"]}}
+    },
+    {
+      "name": "ESP32 capability declaration",
+      "message": {"v":4,"type":"capabilities","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":10,"expires_in_ms":2500,"payload":{"features":["session_control","stop_handshake","capture_handshake","fault_recovery"]}}
+    },
+    {
+      "name": "UNO Q capability declaration",
+      "message": {"v":4,"type":"capabilities","source":"uno_q","device_id":"uno-1","boot_id":"uno-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":10,"expires_in_ms":2500,"payload":{"features":["row_observation","fault_recovery"]}}
+    },
+    {
+      "name": "session request",
+      "message": {"v":4,"type":"session_request","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":2,"correlation_id":"session-start-1","sent_uptime_ms":20,"expires_in_ms":2500,"payload":{"action":"start"}}
+    },
+    {
+      "name": "session state reports attained state separately",
+      "message": {"v":4,"type":"session_state","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":2,"correlation_id":"session-start-1","sent_uptime_ms":21,"expires_in_ms":2500,"payload":{"request_seq":2,"state":"active","state_seq":1}}
+    },
+    {
+      "name": "row observation",
+      "message": {"v":4,"type":"row_observation","source":"uno_q","device_id":"uno-1","boot_id":"uno-boot-1","session_id":"inspect-1","seq":2,"correlation_id":null,"sent_uptime_ms":30,"expires_in_ms":800,"payload":{"frame_seq":4,"observed_at_uptime_ms":30,"row_found":true,"confidence":0.8,"error_norm":-0.1}}
+    },
+    {
+      "name": "row unavailable remains explicit",
+      "message": {"v":4,"type":"row_unavailable","source":"uno_q","device_id":"uno-1","boot_id":"uno-boot-1","session_id":"inspect-1","seq":3,"correlation_id":null,"sent_uptime_ms":31,"expires_in_ms":800,"payload":{"frame_seq":5,"reason":"frame_unavailable"}}
+    },
+    {
+      "name": "operator stop request",
+      "message": {"v":4,"type":"stop_request","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":3,"correlation_id":"stop-1","sent_uptime_ms":40,"expires_in_ms":1500,"payload":{"reason":"operator"}}
+    },
+    {
+      "name": "stop state remains logically disabled",
+      "message": {"v":4,"type":"stop_state","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":3,"correlation_id":"stop-1","sent_uptime_ms":41,"expires_in_ms":1500,"payload":{"request_seq":3,"state":"stop_latched","state_seq":2,"motion_permission":false,"outputs_enabled":false}}
+    },
+    {
+      "name": "capture offer",
+      "message": {"v":4,"type":"capture_offer","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":4,"correlation_id":"capture-1","sent_uptime_ms":50,"expires_in_ms":5000,"payload":{"capture_id":"cap-1","reason":"inspection_checkpoint"}}
+    },
+    {
+      "name": "phone acknowledges capture offer write",
+      "message": {"v":4,"type":"write_ack","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":4,"correlation_id":"capture-1","sent_uptime_ms":51,"expires_in_ms":5000,"payload":{"acknowledged_type":"capture_offer","acknowledged_seq":4,"disposition":"queued","error_code":null}}
+    },
+    {
+      "name": "phone capture result",
+      "message": {"v":4,"type":"capture_result","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":5,"correlation_id":"capture-1","sent_uptime_ms":52,"expires_in_ms":5000,"payload":{"offer_seq":4,"capture_id":"cap-1","status":"captured","photo_id":"photo-1","error_code":null}}
+    },
+    {
+      "name": "rover acceptance is separate from write acknowledgment",
+      "message": {"v":4,"type":"capture_receipt","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":5,"correlation_id":"capture-1","sent_uptime_ms":53,"expires_in_ms":5000,"payload":{"result_seq":5,"status":"accepted","error_code":null}}
+    },
+    {
+      "name": "fault report",
+      "message": {"v":4,"type":"fault_report","source":"uno_q","device_id":"uno-1","boot_id":"uno-boot-1","session_id":"inspect-1","seq":4,"correlation_id":null,"sent_uptime_ms":60,"expires_in_ms":3000,"payload":{"fault_id":"fault-1","code":"camera_unavailable","severity":"advisory"}}
+    },
+    {
+      "name": "recovery request",
+      "message": {"v":4,"type":"recovery_request","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":6,"correlation_id":"recover-1","sent_uptime_ms":70,"expires_in_ms":3000,"payload":{"fault_device_id":"uno-1","fault_boot_id":"uno-boot-1","fault_id":"fault-1","action":"acknowledge"}}
+    },
+    {
+      "name": "recovery state does not imply output enable",
+      "message": {"v":4,"type":"recovery_state","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":6,"correlation_id":"recover-1","sent_uptime_ms":71,"expires_in_ms":3000,"payload":{"fault_device_id":"uno-1","fault_boot_id":"uno-boot-1","fault_id":"fault-1","request_seq":6,"state":"acknowledged","state_seq":3}}
+    },
+    {
+      "name": "advisory analysis status",
+      "message": {"v":4,"type":"analysis_status","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":7,"correlation_id":"capture-1","sent_uptime_ms":72,"expires_in_ms":10000,"payload":{"capture_id":"cap-1","status":"review_required","result_id":null}}
+    },
+    {
+      "name": "capture offer can include alley index without distance",
+      "message": {"v":4,"type":"capture_offer","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":7,"correlation_id":"capture-alley","sent_uptime_ms":73,"expires_in_ms":5000,"payload":{"capture_id":"cap-alley","reason":"inspection_checkpoint","alley_index":0}}
+    },
+    {
+      "name": "capture offer can include distance without alley index",
+      "message": {"v":4,"type":"capture_offer","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":8,"correlation_id":"capture-distance","sent_uptime_ms":74,"expires_in_ms":5000,"payload":{"capture_id":"cap-distance","reason":"inspection_checkpoint","distance_m":12.5}}
+    },
+    {
+      "name": "capture result can echo optional event location metadata",
+      "message": {"v":4,"type":"capture_result","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":8,"correlation_id":"capture-event","sent_uptime_ms":75,"expires_in_ms":5000,"payload":{"offer_seq":9,"capture_id":"cap-event","status":"captured","photo_id":"photo-event","error_code":null,"alley_index":3,"distance_m":12.5}}
+    }
+  ],
+  "invalid": [
+    {
+      "name": "v3 remains a separate contract",
+      "message": {"v":3,"type":"inspection_command","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":1,"correlation_id":"cmd-1","sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"action":"start"}}
+    },
+    {
+      "name": "wrong role cannot send row observation",
+      "message": {"v":4,"type":"row_observation","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"frame_seq":1,"observed_at_uptime_ms":1,"row_found":true,"confidence":0.7,"error_norm":0.0}}
+    },
+    {
+      "name": "unknown payload key rejected",
+      "message": {"v":4,"type":"session_request","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":1,"correlation_id":"start-1","sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"action":"start","motor_speed":0.1}}
+    },
+    {
+      "name": "unknown envelope key rejected",
+      "message": {"v":4,"type":"capabilities","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":1000,"trace":"unexpected","payload":{"features":[]}}
+    },
+    {
+      "name": "request requires correlation ID",
+      "message": {"v":4,"type":"stop_request","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"reason":"operator"}}
+    },
+    {
+      "name": "row event requires session ID",
+      "message": {"v":4,"type":"row_unavailable","source":"uno_q","device_id":"uno-1","boot_id":"uno-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"frame_seq":1,"reason":"frame_unavailable"}}
+    },
+    {
+      "name": "expiry cannot be zero",
+      "message": {"v":4,"type":"capabilities","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":0,"payload":{"features":[]}}
+    },
+    {
+      "name": "expiry is capped",
+      "message": {"v":4,"type":"capabilities","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":30001,"payload":{"features":[]}}
+    },
+    {
+      "name": "stop status cannot enable motion or outputs",
+      "message": {"v":4,"type":"stop_state","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":1,"correlation_id":"stop-1","sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"request_seq":1,"state":"stop_latched","state_seq":1,"motion_permission":false,"outputs_enabled":true}}
+    },
+    {
+      "name": "UNO Q cannot acknowledge ESP32 request",
+      "message": {"v":4,"type":"write_ack","source":"uno_q","device_id":"uno-1","boot_id":"uno-boot-1","session_id":"inspect-1","seq":1,"correlation_id":"stop-1","sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"acknowledged_type":"stop_request","acknowledged_seq":1,"disposition":"queued","error_code":null}}
+    },
+    {
+      "name": "phone cannot claim ESP32 acceptance receipt",
+      "message": {"v":4,"type":"capture_receipt","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":1,"correlation_id":"capture-1","sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"result_seq":1,"status":"accepted","error_code":null}}
+    },
+    {
+      "name": "phone capability list cannot claim ESP32 feature",
+      "message": {"v":4,"type":"capabilities","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":null,"seq":1,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"features":["session_control"]}}
+    },
+    {
+      "name": "boolean is not an integer sequence",
+      "message": {"v":4,"type":"capabilities","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":null,"seq":true,"correlation_id":null,"sent_uptime_ms":1,"expires_in_ms":1000,"payload":{"features":[]}}
+    },
+    {
+      "name": "alley index cannot be negative",
+      "message": {"v":4,"type":"capture_offer","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":9,"correlation_id":"capture-negative-alley","sent_uptime_ms":76,"expires_in_ms":5000,"payload":{"capture_id":"cap-bad","reason":"inspection_checkpoint","alley_index":-1}}
+    },
+    {
+      "name": "alley index must be an integer",
+      "message": {"v":4,"type":"capture_result","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":9,"correlation_id":"capture-fractional-alley","sent_uptime_ms":77,"expires_in_ms":5000,"payload":{"offer_seq":1,"capture_id":"cap-bad","status":"failed","photo_id":null,"error_code":"capture_failed","alley_index":1.5}}
+    },
+    {
+      "name": "boolean is not an alley index",
+      "message": {"v":4,"type":"capture_offer","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":11,"correlation_id":"capture-boolean-alley","sent_uptime_ms":77,"expires_in_ms":5000,"payload":{"capture_id":"cap-bad","reason":"inspection_checkpoint","alley_index":true}}
+    },
+    {
+      "name": "distance cannot be negative",
+      "message": {"v":4,"type":"capture_offer","source":"esp32","device_id":"rover-1","boot_id":"rover-boot-1","session_id":"inspect-1","seq":10,"correlation_id":"capture-negative-distance","sent_uptime_ms":78,"expires_in_ms":5000,"payload":{"capture_id":"cap-bad","reason":"inspection_checkpoint","distance_m":-0.1}}
+    },
+    {
+      "name": "distance must be numeric",
+      "message": {"v":4,"type":"capture_result","source":"phone","device_id":"phone-1","boot_id":"phone-boot-1","session_id":"inspect-1","seq":10,"correlation_id":"capture-string-distance","sent_uptime_ms":79,"expires_in_ms":5000,"payload":{"offer_seq":1,"capture_id":"cap-bad","status":"failed","photo_id":null,"error_code":"capture_failed","distance_m":"12.5"}}
+    }
+  ],
+  "raw_valid": [
+    {
+      "name": "integral decimal JSON numbers agree across runtimes",
+      "line": "{\"v\":4.0,\"type\":\"session_request\",\"source\":\"phone\",\"device_id\":\"phone-1\",\"boot_id\":\"phone-boot-1\",\"session_id\":\"inspect-1\",\"seq\":1.0,\"correlation_id\":\"start-1\",\"sent_uptime_ms\":10.0,\"expires_in_ms\":1000.0,\"payload\":{\"action\":\"start\"}}"
+    },
+    {
+      "name": "maximum unsigned wire integers remain exact",
+      "line": "{\"v\":4,\"type\":\"capabilities\",\"source\":\"phone\",\"device_id\":\"phone-1\",\"boot_id\":\"phone-boot-1\",\"session_id\":null,\"seq\":4294967295,\"correlation_id\":null,\"sent_uptime_ms\":18446744073709551615,\"expires_in_ms\":30000,\"payload\":{\"features\":[]}}"
+    },
+    {
+      "name": "non-negative alley and zero distance values are accepted",
+      "line": "{\"v\":4,\"type\":\"capture_offer\",\"source\":\"esp32\",\"device_id\":\"rover-1\",\"boot_id\":\"rover-boot-1\",\"session_id\":\"inspect-1\",\"seq\":1,\"correlation_id\":\"capture-zero\",\"sent_uptime_ms\":1,\"expires_in_ms\":1000,\"payload\":{\"capture_id\":\"cap-zero\",\"reason\":\"inspection_checkpoint\",\"alley_index\":0,\"distance_m\":0.0}}"
+    }
+  ],
+  "raw_invalid": [
+    {
+      "name": "unsafe integral decimal is rejected consistently",
+      "line": "{\"v\":4,\"type\":\"capabilities\",\"source\":\"phone\",\"device_id\":\"phone-1\",\"boot_id\":\"phone-boot-1\",\"session_id\":null,\"seq\":1,\"correlation_id\":null,\"sent_uptime_ms\":9007199254740992.0,\"expires_in_ms\":30000,\"payload\":{\"features\":[]}}"
+    },
+    {
+      "name": "uint64 timestamp overflow is rejected",
+      "line": "{\"v\":4,\"type\":\"capabilities\",\"source\":\"phone\",\"device_id\":\"phone-1\",\"boot_id\":\"phone-boot-1\",\"session_id\":null,\"seq\":1,\"correlation_id\":null,\"sent_uptime_ms\":18446744073709551616,\"expires_in_ms\":30000,\"payload\":{\"features\":[]}}"
+    },
+    {
+      "name": "duplicate JSON keys are rejected",
+      "line": "{\"v\":4,\"v\":4,\"type\":\"capabilities\",\"source\":\"phone\",\"device_id\":\"phone-1\",\"boot_id\":\"phone-boot-1\",\"session_id\":null,\"seq\":1,\"correlation_id\":null,\"sent_uptime_ms\":1,\"expires_in_ms\":1000,\"payload\":{\"features\":[]}}"
+    },
+    {
+      "name": "non-finite event distance is rejected",
+      "line": "{\"v\":4,\"type\":\"capture_offer\",\"source\":\"esp32\",\"device_id\":\"rover-1\",\"boot_id\":\"rover-boot-1\",\"session_id\":\"inspect-1\",\"seq\":1,\"correlation_id\":\"capture-infinite\",\"sent_uptime_ms\":1,\"expires_in_ms\":1000,\"payload\":{\"capture_id\":\"cap-inf\",\"reason\":\"inspection_checkpoint\",\"distance_m\":1e309}}"
+    }
+  ],
+  "delivery_cases": [
+    {
+      "name": "fresh message is accepted",
+      "steps": [{"message_valid_index":0,"age_ms":100}],
+      "accepted": [true]
+    },
+    {
+      "name": "stale message is rejected",
+      "steps": [{"message_valid_index":5,"age_ms":801}],
+      "accepted": [false]
+    },
+    {
+      "name": "stale rejection does not consume the sequence",
+      "steps": [{"message_valid_index":5,"age_ms":801},{"message_valid_index":5,"age_ms":0}],
+      "accepted": [false,true]
+    },
+    {
+      "name": "replayed sequence is rejected",
+      "steps": [{"message_valid_index":0,"age_ms":0},{"message_valid_index":0,"age_ms":0}],
+      "accepted": [true,false]
+    },
+    {
+      "name": "reused request correlation is rejected even with a higher sequence",
+      "steps": [{"message_valid_index":3,"age_ms":0},{"message_valid_index":3,"overrides":{"seq":3},"age_ms":0}],
+      "accepted": [true,false]
+    },
+    {
+      "name": "response with the wrong expected correlation is rejected",
+      "steps": [
+        {"message_valid_index":10,"age_ms":0,"expected_correlation_id":"some-other-request"},
+        {"message_valid_index":10,"age_ms":0,"expected_correlation_id":"capture-1"}
+      ],
+      "accepted": [false,true]
+    },
+    {
+      "name": "response with the wrong expected session is rejected",
+      "steps": [
+        {"message_valid_index":4,"age_ms":0,"expected_session_id":"another-session"},
+        {"message_valid_index":4,"age_ms":0,"expected_session_id":"inspect-1"}
+      ],
+      "accepted": [false,true]
+    }
+  ],
+  "size_limit_cases": [
+    {"name":"oversized 4097-byte input is rejected", "bytes":4097, "accepted":false}
+  ]
+}

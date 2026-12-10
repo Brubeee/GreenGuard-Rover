@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.pio/
+.venv/
+node_modules/
+.env
+.env.*
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.apk
+*.idsig
+*.bin
+*.p12
+*.log
+*.FCBak

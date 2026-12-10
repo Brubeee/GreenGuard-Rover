@@ -1,0 +1,18 @@
+file	X	Y	Z	vol_cm3	watertight	bodies	overhang_mm2	bridge_mm2	fits	note
+01_Chassis_Front_Tub.stl	213.0	166.0	62.0	397.8	True	1	689	5006	True	floor down
+02_Chassis_Front_Under_Rail_Frame.stl	205.0	86.0	33.2	48.3	True	1	0	39	True	flipped, floor face down
+03_Chassis_Front_Pivot_Hanger_A_inner.stl	31.0	38.0	45.0	9.3	True	1	14	11	True	flipped, pad face down
+04_Chassis_Front_Pivot_Hanger_B_outer.stl	31.0	38.0	45.0	9.3	True	1	14	11	True	flipped, pad face down
+05_Chassis_Rear_Tub.stl	160.0	80.0	61.0	134.1	True	1	0	1524	True	floor down
+17_Chassis_Alignment_Key_x2.stl	9.6	19.6	2.8	0.5	True	1	0	0	True	flat
+06_Chassis_Rear_Under_U_Rail.stl	86.0	75.0	10.0	18.0	True	1	0	20	True	flipped, floor face down
+07_Chassis_Rear_Motor_Pod_A.stl	45.0	60.0	50.0	37.5	True	1	296	163	True	on inner face
+08_Chassis_Rear_Motor_Pod_B.stl	45.0	60.0	50.0	37.5	True	1	296	163	True	on inner face
+09_Front_Rocker.stl	212.1	212.1	31.0	138.1	True	1	79	3127	True	flat, platforms up, diagonal on bed
+10_Cover_Front.stl	8.0	160.0	145.0	47.5	True	1	22	0	True	standing on edge
+11_Cover_Rear.stl	8.0	160.0	145.0	46.6	True	1	133	24	True	standing on edge
+12_Mast_Lower.stl	200.0	16.0	15.0	25.9	True	1	2040	74	True	lying, flat down
+13_Mast_Upper_And_Phone_Carrier.stl	210.0	28.0	9.4	20.3	True	1	210	0	True	rod flat + plate down
+14_Phone_Fixed_Jaw.stl	8.0	28.0	16.8	3.6	True	1	0	0	True	upright
+15_Mast_Clamp_Jaw.stl	44.0	40.0	17.5	25.9	True	1	0	0	True	cradle up
+16_Phone_Adjustable_Jaw.stl	5.0	28.0	16.0	1.9	True	1	0	0	True	on end

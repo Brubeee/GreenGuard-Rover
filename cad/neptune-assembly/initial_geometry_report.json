@@ -1,0 +1,109 @@
+{
+  "parts": [
+    {
+      "name": "Main_Chassis_Rear_With_Alignment_Keys",
+      "dims_mm": [
+        212.132,
+        212.132,
+        106.0
+      ],
+      "sha256": "ae3800e1445c752b8f938390202d79dc229537c0c63db6a74dac80de467ecbfc",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Main_Chassis_Front_With_Key_Sockets",
+      "dims_mm": [
+        213.0,
+        166.0,
+        107.0
+      ],
+      "sha256": "04d9e906477605d81c28cd58e4ed39f22885d3ff7f0df2698145a76e15d2aae9",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Sculpted_Cover_Rear",
+      "dims_mm": [
+        145.0,
+        160.0,
+        8.0
+      ],
+      "sha256": "629006bee0673440bdf2e3cf52b72648e407a6ffdda983e312adc2f83cd70cb4",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Sculpted_Cover_Front",
+      "dims_mm": [
+        145.0,
+        160.0,
+        8.0
+      ],
+      "sha256": "06294241d77bcf8e0b4c817e5d0b79500e771d6c3b5bffeff05e7bd10e838a77",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Front_Rocker_With_Metal_Bracket_Platforms",
+      "dims_mm": [
+        212.132,
+        212.132,
+        31.0
+      ],
+      "sha256": "036260cc3ac80ae9417e387c8adf1a319bdb3298e818c6bf7eb4177d2b2e3a0d",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Mast_Removable_Clamp_Jaw",
+      "dims_mm": [
+        17.5,
+        40.0,
+        44.0
+      ],
+      "sha256": "acf38e1d716ade3f76f76f3570de946b331b4646c3b7fc379005266f370893b1",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Printed_Mast_Lower_16mm",
+      "dims_mm": [
+        200.0,
+        16.0,
+        16.0
+      ],
+      "sha256": "87c27710b3c1b0a27d9e41bfd966d9b89596c76181543f52c71b1c4a69e84f71",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Printed_Mast_Upper_And_Phone_Carrier",
+      "dims_mm": [
+        210.0,
+        28.0,
+        26.2
+      ],
+      "sha256": "7c39f412d614abbbe908446603c318b93f1043b41f872bf694a3537b8e3231c0",
+      "within_225x225x280": true
+    },
+    {
+      "name": "Printed_Phone_Adjustable_Jaw",
+      "dims_mm": [
+        16.0,
+        28.0,
+        5.0
+      ],
+      "sha256": "d75ebf3d00ae5d11824633d1c8f1b43911192dd39254d95a21b4a8038107d644",
+      "within_225x225x280": true
+    }
+  ],
+  "body_pair_intersection_mm3": 0.0,
+  "roof_pair_intersection_mm3": 0.0,
+  "plate_body_intersection_mm3": [
+    [
+      "REF_Steel_Splice_Left",
+      0.0,
+      0.0
+    ],
+    [
+      "REF_Steel_Splice_Right",
+      0.0,
+      0.0
+    ]
+  ],
+  "scope": "Nominal solid and mesh checks only. These do not prove printability, strength, fastener access, or physical fit."
+}
